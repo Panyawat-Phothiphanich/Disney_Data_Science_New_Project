@@ -1,0 +1,4947 @@
+[
+  {
+    "region_version_id": "150-road-v1",
+    "camera_id": "150",
+    "camera_view_id": "150-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "832d2fce932b91b42a67660030ce567aad2303729e51a20fdabad47d63042758",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.45,
+        "y": 0.12
+      },
+      {
+        "x": 0.57,
+        "y": 0.12
+      },
+      {
+        "x": 0.76,
+        "y": 0.87
+      },
+      {
+        "x": 0.0,
+        "y": 0.87
+      },
+      {
+        "x": 0.0,
+        "y": 0.55
+      },
+      {
+        "x": 0.23,
+        "y": 0.38
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "1060-road-v1",
+    "camera_id": "1060",
+    "camera_view_id": "1060-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "5a2e7e029ed6f8d4830b20410092731a76347fd4c1637587dd80fab570dcdc76",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.25,
+        "y": 0.04
+      },
+      {
+        "x": 0.48,
+        "y": 0.04
+      },
+      {
+        "x": 0.68,
+        "y": 0.42
+      },
+      {
+        "x": 0.99,
+        "y": 0.75
+      },
+      {
+        "x": 0.99,
+        "y": 0.87
+      },
+      {
+        "x": 0.02,
+        "y": 0.87
+      },
+      {
+        "x": 0.1,
+        "y": 0.42
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "139-road-v1",
+    "camera_id": "139",
+    "camera_view_id": "139-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "db276a044fc6315ef2b709243ac868873ec196328e68f232fd3855aa20c0c54c",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.45,
+        "y": 0.18
+      },
+      {
+        "x": 0.55,
+        "y": 0.18
+      },
+      {
+        "x": 0.97,
+        "y": 0.88
+      },
+      {
+        "x": 0.14,
+        "y": 0.88
+      },
+      {
+        "x": 0.25,
+        "y": 0.53
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "239-road-v1",
+    "camera_id": "239",
+    "camera_view_id": "239-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "1bde8d204e55ac7f35b1958fd4fa802d702be5036c8a183147b8704ddf5d24b7",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.46,
+        "y": 0.02
+      },
+      {
+        "x": 0.78,
+        "y": 0.02
+      },
+      {
+        "x": 0.65,
+        "y": 0.35
+      },
+      {
+        "x": 0.88,
+        "y": 0.88
+      },
+      {
+        "x": 0.03,
+        "y": 0.88
+      },
+      {
+        "x": 0.23,
+        "y": 0.45
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "196-road-v1",
+    "camera_id": "196",
+    "camera_view_id": "196-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "edf67f93e314c89f60637b64d67c4f048ee7a2e7b41cb3e35d10903d0e9d8bf8",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.45,
+        "y": 0.03
+      },
+      {
+        "x": 0.54,
+        "y": 0.03
+      },
+      {
+        "x": 0.89,
+        "y": 0.88
+      },
+      {
+        "x": 0.04,
+        "y": 0.88
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "432-road-v1",
+    "camera_id": "432",
+    "camera_view_id": "432-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "2f328f917c3423e64df95e19922746bfc29b6a4db8f6cd782b4b893aa5460f16",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.05,
+        "y": 0.12
+      },
+      {
+        "x": 0.81,
+        "y": 0.06
+      },
+      {
+        "x": 0.97,
+        "y": 0.34
+      },
+      {
+        "x": 0.61,
+        "y": 0.88
+      },
+      {
+        "x": 0.0,
+        "y": 0.88
+      },
+      {
+        "x": 0.0,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "395-road-v1",
+    "camera_id": "395",
+    "camera_view_id": "395-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "7d172168a741e64d38fd6ea5fef537fd9e8efde12a648f61e7090344707d36fc",
+    "reference_width_px": 348,
+    "reference_height_px": 261,
+    "polygon_normalized": [
+      {
+        "x": 0.19,
+        "y": 0.18
+      },
+      {
+        "x": 0.32,
+        "y": 0.17
+      },
+      {
+        "x": 0.48,
+        "y": 0.49
+      },
+      {
+        "x": 0.59,
+        "y": 0.52
+      },
+      {
+        "x": 0.7,
+        "y": 0.87
+      },
+      {
+        "x": 0.0,
+        "y": 0.87
+      },
+      {
+        "x": 0.0,
+        "y": 0.6
+      },
+      {
+        "x": 0.24,
+        "y": 0.54
+      },
+      {
+        "x": 0.19,
+        "y": 0.37
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "112-road-v1",
+    "camera_id": "112",
+    "camera_view_id": "112-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "648ec0dbd5a94c1f544d728e6549ba02af58b6e6e06c281375a2c1456fa73c03",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.15,
+        "y": 0.1
+      },
+      {
+        "x": 0.9,
+        "y": 0.0
+      },
+      {
+        "x": 0.98,
+        "y": 0.87
+      },
+      {
+        "x": 0.0,
+        "y": 0.87
+      },
+      {
+        "x": 0.0,
+        "y": 0.44
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "136-road-v1",
+    "camera_id": "136",
+    "camera_view_id": "136-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "3eab3e422b3313027dd295fdcd07e900f4225d3a78ab563295814c03fdec1164",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.29,
+        "y": 0.06
+      },
+      {
+        "x": 0.43,
+        "y": 0.06
+      },
+      {
+        "x": 0.72,
+        "y": 0.88
+      },
+      {
+        "x": 0.0,
+        "y": 0.88
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "137-road-v1",
+    "camera_id": "137",
+    "camera_view_id": "137-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "ca012f7f8756ccb27dd202f3edba6e82d37b416e3926d5b75dcaf3bbdee78fd6",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.48,
+        "y": 0.14
+      },
+      {
+        "x": 0.56,
+        "y": 0.14
+      },
+      {
+        "x": 0.95,
+        "y": 0.88
+      },
+      {
+        "x": 0.1,
+        "y": 0.88
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null
+  },
+  {
+    "region_version_id": "11-sampled-road-v1",
+    "camera_id": "11",
+    "camera_view_id": "11-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "64bc37fd70e74a5ffe0464c7793b75b370eaa9ea81b13d3203bae3d795155202",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.32,
+        "y": 0.03
+      },
+      {
+        "x": 0.8,
+        "y": 0.03
+      },
+      {
+        "x": 0.97,
+        "y": 0.96
+      },
+      {
+        "x": 0.02,
+        "y": 0.96
+      },
+      {
+        "x": 0.03,
+        "y": 0.45
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "64bc37fd70e74a5ffe0464c7793b75b370eaa9ea81b13d3203bae3d795155202",
+      "2fe8fe3b4ad2a370096cd9857852982964969202bd694ba375576f3ec4ac8fc7",
+      "3d2a20be5329ff49ce83fcb7858b739dfb193292267876ef39627084ddf64fe2",
+      "1bb30832a7f50240a49458aedffb9110a25a893a91e859c0bb2589e25fae1e8b",
+      "b6ea875187f31f6642c38cf8e9dabf23d6d98020f826226bd0cec6dbf7afb660",
+      "4ecd448a1a2af90c9a5441932f5a0780a30e50d39af5d0238d531d6a2dc8c186",
+      "bea66ddb503be72454fcd6f85fd2c196fa17e68d5fa30ddf8d8cef89a69407c6",
+      "e807e23922651b313593d2f522c4a226b9535bf8ec149a98c1f1a7bb788da6ab",
+      "62562f1a03a3c0d0db3dcf8465494a9b8c03af804d610de3504ef52e090ee6be",
+      "6d4a4c3d03dddd947205f08df28ba1b66fdd3eec98cf4bad17064884ef912fed",
+      "8cbe5137e56d5354d5be04ec808d483169d7bb70e50aec0a153b8b19c7bd660f",
+      "7c6b37e99839ce83a490e342b16972e286763a5e6960ff079fb2ebd1776ee3b2"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable divided-road view across twelve samples; both carriageways, clock strip excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "18-sampled-road-v1",
+    "camera_id": "18",
+    "camera_view_id": "18-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "9f398c6d19c07a745de4747897a83750ebeeb3a6da027b0ca946f588c6b735f4",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.39,
+        "y": 0.13
+      },
+      {
+        "x": 0.64,
+        "y": 0.13
+      },
+      {
+        "x": 0.99,
+        "y": 0.87
+      },
+      {
+        "x": 0.02,
+        "y": 0.87
+      },
+      {
+        "x": 0.15,
+        "y": 0.53
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "9f398c6d19c07a745de4747897a83750ebeeb3a6da027b0ca946f588c6b735f4",
+      "ef04cd450ef953cee1bc3c09d6f2ea478633c91076ceb383184e7c9c14c9b5a9",
+      "da7c4782eb57dcfd0027a1848e1912e3ad28534a2f3f8b57261d75fbc477aa75",
+      "e3efd0573972d720bea3106382ee7871fcfde96c3589b45a57b71d95c79c557a",
+      "655ade11b980c628e3ff87d2a7b223e3ba4b43cc0b28e34e5242591e0a3ead78",
+      "f18e076fad484489167f9e5eadfe17638655e1e9445a20fc5ac409a11b9192d3",
+      "e79521cd4d11a152e382609a2e63bf0aedfc4d67ef7d0a8bced7f1852728731d",
+      "ebcf0b36b778c1c2eba87228bafcf4719cad9baafac8f18355bf58a1d11dc1d1",
+      "45fa3c73bebd9e59dc1d30d01887d82473b351224675a62935de29cfcca2331b",
+      "1842e364f44bcf2550a48fa82458cfd63eab1fee491042cc8da3c4cdf2df78fd"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction approach; severe glare in samples 7 and 12 excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "26-sampled-road-v1",
+    "camera_id": "26",
+    "camera_view_id": "26-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e4aa4afd1d74602d84a386ad67438b96883ebbb2b47a336cee091dc259fd3e77",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.41,
+        "y": 0.04
+      },
+      {
+        "x": 0.67,
+        "y": 0.04
+      },
+      {
+        "x": 0.98,
+        "y": 0.96
+      },
+      {
+        "x": 0.0,
+        "y": 0.96
+      },
+      {
+        "x": 0.0,
+        "y": 0.46
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e4aa4afd1d74602d84a386ad67438b96883ebbb2b47a336cee091dc259fd3e77",
+      "04e533237a5a13e58005652899d23edda5187f46bafbd55abe676d9f0e8badf2",
+      "6debc4cb634f9f25fc611ac0f3500397bc1cd134d96cc716acec83bdd68a1181",
+      "f6843248ddc25e4d850429264e444205cee90d9aad275909a9e2cbb97417dc32",
+      "a7bee77bebdea28f7fbbd9f264a4df1214a8ca37dc3c46c1e8bc31bb06b393cb",
+      "71b25e5de5feb3311378a2e38eb0655c53f6972d3a1a1fadc371fd2617292efa",
+      "433ed1c27f1d3d5335fd95b83ce4a10eec0697ea8c8b364c17964a7687038f55",
+      "a0289a7db1419f255b6636d55cad988a01d7bb258d0be618d043483dbd9802c1",
+      "fee9d4ca6f6fe4c8491a1d6d8bb84c356e9795e6f6da3a252b202f1393fe2a06",
+      "8608635fa4591393f0c90aa1929b6792da27a4137b138e14268921de7b232c27",
+      "a69f327aab1e7d4f2b8dbd2e40cb42d4edc480ed2d047c59aad6e86672a46d38"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable approach geometry; final sample has severe headlight glare.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "32-sampled-road-v1",
+    "camera_id": "32",
+    "camera_view_id": "32-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "ca5c5790efbbbde4fcf100dcd1b17f07bbab9819ae0bef98f0c8d9d10858a6ff",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.42,
+        "y": 0.12
+      },
+      {
+        "x": 0.59,
+        "y": 0.12
+      },
+      {
+        "x": 0.96,
+        "y": 0.94
+      },
+      {
+        "x": 0.13,
+        "y": 0.94
+      },
+      {
+        "x": 0.29,
+        "y": 0.45
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "ca5c5790efbbbde4fcf100dcd1b17f07bbab9819ae0bef98f0c8d9d10858a6ff",
+      "e5acbb2e090e84ff7bb8c4730e76361775d85ba9aee5c95b50f5205dd73f0490",
+      "953d2efd1def5156c89cb7eb60d449f96a99ee767fbd2f2e389631356c2ebd3e",
+      "451efa88f6e50f69355bfe1217401703b511250629f66454acb69e62ad66549b",
+      "b03a527db3bd5cf14d23ae51e4087b954e57718b477b745d6c9b3dcc8763226d",
+      "dc4bd072d4c3733869907d626f5d62d283780c74d8a22791b567a9b40816fc30",
+      "eb7233065fdcecc16752640b4632b5e564faa2cc3a0a63bc05cfbbf07b8f3bfa",
+      "012b79d635f098d4ecf15d65521059b66d584ff44dad094f83cbf2034cfd63e6",
+      "b9620003207d8fd8eebc36513b43672eadc258f3e52e94bcaad3481d9a5465a5",
+      "1465bd9f9e71a4eb27aa9a6adb7934da4a35a2b449c826848b22ed9bae235b09",
+      "a50576d1172d97d464168a9196dbc2747894f514198c2709d84dc9ca87abd7cf",
+      "7ac73a957d9a88c0fbb8bc1212ab31de26466fd3e0d9154bcafaa184bcc4616d"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable bidirectional road view; road narrowed to avoid sidewalks and parked edge clutter.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "36-sampled-road-v1",
+    "camera_id": "36",
+    "camera_view_id": "36-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "a1d2d7637a1d2b3f0f18a5dc060f9882a713be45cf2d46a631ff4fa802cf0d0e",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0,
+        "y": 0.23
+      },
+      {
+        "x": 1,
+        "y": 0.23
+      },
+      {
+        "x": 1,
+        "y": 0.87
+      },
+      {
+        "x": 0,
+        "y": 0.87
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "a1d2d7637a1d2b3f0f18a5dc060f9882a713be45cf2d46a631ff4fa802cf0d0e",
+      "cd79bb16a79fb1c110720f7c04632430ef40b63f74f92936071672c618f5ed90",
+      "14728053f4d1241154619b0b8a55891e94a2931c6731bb2c667ad816cccd3aa1",
+      "fcb4c6a218809e7d0e6a0065a6fb207e3d3b9bdadc48b9814bf768ad690d3774",
+      "b9615efbdf140ee22e88383220d0aa7d164b68bc77693b267b77acc10fd42a69",
+      "e71a7d3294b8c72613f261a7154d09f951854d10503f910c4a88f89a9bdca605",
+      "6d1193a4a1ef6090812ce3e43d09da09ffe286e1bbe6c6f22fec210f6c1d0f06",
+      "6be07fccccf6d12e37239d1d7cc251984c12887a6aa60ea7c093a7ed404d7817"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction view; overhead structure masked. Glare-heavy night samples excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "68-sampled-road-v1",
+    "camera_id": "68",
+    "camera_view_id": "68-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "efa9fff131c1256c6f6e9ea1400af22f7f2d47a0270368a245241d54da60f5d2",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.43,
+        "y": 0.02
+      },
+      {
+        "x": 0.75,
+        "y": 0.02
+      },
+      {
+        "x": 0.97,
+        "y": 0.95
+      },
+      {
+        "x": 0.02,
+        "y": 0.95
+      },
+      {
+        "x": 0.12,
+        "y": 0.53
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "efa9fff131c1256c6f6e9ea1400af22f7f2d47a0270368a245241d54da60f5d2",
+      "4e9c760ad36502f3cbbd0ffaf0a9cb3c865dd73fc0c1d937d062965b4f9c997d",
+      "d1784d4da5008fa2809f5bc807d88a6552e3fe15dbc498cdd3c255a4ec7629c0",
+      "0416baafc04db35385e4e2a34a2347008a9576bac751ac016bd22c406ac9287b",
+      "394fc609eeecc9b8acbc4180d58197f8113b192993df33c7a444d953f97d0ebf",
+      "d766d43e22f4b50c7c7df5d4e4b9fc9552a16ef49f4305c898a4999dbcc52da5",
+      "421c1097f18ca314de9fc57ccdb80f0a332bbfcb1731746ca50f2e008ea26bc3",
+      "ed37cf4e9e53d4f5b8a46f002b64b16ba149d554bc9851b2b5c6906b315028c4",
+      "8e2e2fc3b651cd2646f6a43d0aab14efffa2bd987615638c7443da73d17c725c",
+      "cf80c2ffe727d433c3bb43a1722494082745fa23645efaab61d8db4555d17d32",
+      "e46f249e7a9d831f798a5c9f9c82108e33e1e960edd9446644b7b33e406b70a7",
+      "fa13fa142d097cfb2e1ee5028a559851b60d7d04a4e9b588e082135e9869e78b"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable commercial-street view, street interior excludes most sidewalk/parked-edge clutter.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "70-sampled-road-v1",
+    "camera_id": "70",
+    "camera_view_id": "70-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "2c6d5aa4cd32c1a34d1d593f3a71b3be38e02c8f8528bb38aae678def9d6a027",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.59,
+        "y": 0.02
+      },
+      {
+        "x": 1,
+        "y": 0.02
+      },
+      {
+        "x": 1,
+        "y": 0.96
+      },
+      {
+        "x": 0.38,
+        "y": 0.96
+      },
+      {
+        "x": 0.48,
+        "y": 0.42
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "2c6d5aa4cd32c1a34d1d593f3a71b3be38e02c8f8528bb38aae678def9d6a027",
+      "ce2fbeba97ac782bfa9773bf598f001392b52c383ccf31f2fcded055e92ba907",
+      "f4f8b8defefc7227321a0377944f591e749049ca93691957d9d48ab1a2619944",
+      "d172b71c9d3e846b531e6bc78c8ce5c769549524e59c1ab0c264e3548a54c33a",
+      "e8abbde977eaba71a2f6a238115e1fd5dff7ca3e9ab5c1a463995b8258713ced",
+      "b4f8789cb7cb406baa7c153baf8db0fa322f9456a00cc7f6cdcc69a4d55ddb32",
+      "2b4d7dab2b1b329f2372c4735bb2c81aad5442b7f3c9e21e9acdbfa068ad9262",
+      "0d10550dbd0443e64a965afaf79822ea42d93fa1e96739aeca3d2bd3567b5868",
+      "960d0c94c444c08e40756f7d5f648669d06737ca9367e17e76450ad53db255e4",
+      "2da302e82c61acfdf5ebc55556034acd60cd7db9ce8e8d95f5c7eedfa3b34e29",
+      "b95026712d6eaa86bf729dd2b6117eab9403d8705c0dda64c0b33732651e75c1"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable street with market sidewalk on left; sidewalk excluded, final wet night frame excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "75-sampled-road-v1",
+    "camera_id": "75",
+    "camera_view_id": "75-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "51c12f1442ae6358f9afdd37af3701fd8f00f1b37af8bceee2e01bc0461eff54",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.48,
+        "y": 0.03
+      },
+      {
+        "x": 0.65,
+        "y": 0.03
+      },
+      {
+        "x": 0.78,
+        "y": 0.57
+      },
+      {
+        "x": 0.62,
+        "y": 0.96
+      },
+      {
+        "x": 0.01,
+        "y": 0.96
+      },
+      {
+        "x": 0.24,
+        "y": 0.43
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "51c12f1442ae6358f9afdd37af3701fd8f00f1b37af8bceee2e01bc0461eff54",
+      "ef9a4125cdafe92afc9681f08e1031137c54a085ee2c7ac81224bbddc2152c96",
+      "2f4ba38a6c04632fee0a328b8f787ce69d010350dda2bfee4cfddfefcb8e49b9",
+      "d21c298ed2d49e197bb4a9ecaf03cd1821a61b07fe85b1b7ec92218a9f737b35",
+      "2d354388670588b326e3c1344c97969ad856d3ccb5c2806cfc0a31e6bbb0eb2e",
+      "bcd8b9b2d5c72441d9f0e8eb5b8914836facf455643a03d75597798f987e5868",
+      "25e43de9791f7708df092814f3a35fef7ecd6ec19c9a51dac40e9d22ae74a46c",
+      "385686159c78d48e6ddea55023b57e9a8ba4b788329df849b894787938c24866",
+      "43321055fc983084260eb01bb3043ffae8504032911ed86742733a108b87a385",
+      "6a22ef10f0157ae14be8adad5dbcebf5e733ce5b80796c5c1fd9bdc8d20779bb",
+      "f2790d8dbdbebac897d487a9384213202bd2824258ea0bcb51488470b906ccc5",
+      "f0563623cca6fef7e03461efa2f363e68e3dc73fc1f210162d057bab58384af4"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable main approach; painted island on right excluded. Night headlights remain an accuracy limitation.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "82-sampled-road-v1",
+    "camera_id": "82",
+    "camera_view_id": "82-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "9e60f112ba6b3d57de4be8e7237ae3443615669209fbcd6be3432b19171fec49",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.41,
+        "y": 0.01
+      },
+      {
+        "x": 0.64,
+        "y": 0.01
+      },
+      {
+        "x": 0.99,
+        "y": 0.95
+      },
+      {
+        "x": 0.34,
+        "y": 0.95
+      },
+      {
+        "x": 0.28,
+        "y": 0.51
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "9e60f112ba6b3d57de4be8e7237ae3443615669209fbcd6be3432b19171fec49",
+      "b4ed41411ddee28a7d846ffe0eceb9f87209f33874f47e82462751ab951a094b",
+      "ead954403af30de6d79d708eac85478f70833c9d73bafc2f639777de9033b66b",
+      "75b5aadad5dbbd2c248209aacf36d1db4ca8a302d5737110ad213cbd997a5670",
+      "5cbebd74f49143b7155fca73bc71a08717e479caad15257cbf28f70fd10f08d2",
+      "7ad3165bd150194562ad56522c23b406a59780b416d9d2e79a71209f406301e6",
+      "ad926f185b8e196af9b0da7b2a83f7a9edc169598974feb781cf398f6b92637b",
+      "41a800c7f021f4f5639ff575538bab8a3cc284d2957d03bfe293e40316f07b45",
+      "b7bb1fc4292502c99c8ab469b49e72c0454aa7e2cf9d494563cc027e84cd4c30",
+      "32968a2a10c3041e89c64181cfdf54ec2b7722185d87b5d9998fc766821f883a",
+      "75c451e85b43eebd761d97e83f640f4f07952ec79ad0bea2b4ad123cae11f7d1",
+      "54cf5f1515c3382536c5e2253403ca256b34dcfa80f3a67cc357b2c8dc74db03"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable street corridor. Broad left sidewalk excluded; night glare remains a detector limitation.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "88-sampled-road-v1",
+    "camera_id": "88",
+    "camera_view_id": "88-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "7fcfbe21871eddf674dc3b063fbe8eff6b146d9e21fa68b2cc680e7ea0686dfa",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.43,
+        "y": 0.09
+      },
+      {
+        "x": 0.7,
+        "y": 0.09
+      },
+      {
+        "x": 0.76,
+        "y": 0.88
+      },
+      {
+        "x": 0.3,
+        "y": 0.88
+      },
+      {
+        "x": 0.3,
+        "y": 0.38
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "7fcfbe21871eddf674dc3b063fbe8eff6b146d9e21fa68b2cc680e7ea0686dfa",
+      "a97ab06d2220a2b8fda7532944b4bde91e70f55acacba1a49ceb4209ea5edbab",
+      "15af42c927b85a93938cd45746863fe29a8ac9a3619de9eb5a229a1b9bf03158",
+      "ff10f3a96c53aa73e014374e1e35b165c54ec5926c82dafc856bb510737ea55b",
+      "415cfbdfe502439823bd2b1070b9739f557aa3954c8c50d04fd91dcfd4900c13",
+      "d6897e6be4e1d3b87d1f5a48b4908de5448970caec399d3ea042a33b683eed29",
+      "039c12d88b33e22e959ec94a5a9adc2bc44f58b8b0b0981763224968a9b3ff2e",
+      "7e18cadf4257e05e804fe2ba529153d6804305bf577eb0a81ee2adbdbd1a8f6e",
+      "4a4b145afa9ec1bede4e4822afb19bbd1b68bab95458fdea0b10f3c4f72d6e56"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable elevated view; right camera housing and left sidewalk excluded. Haze/glare samples excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "118-sampled-road-v1",
+    "camera_id": "118",
+    "camera_view_id": "118-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "19df0e9e160fdf44ecd73514af075cab7546a5532e73e9a287d80787555b1244",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.42,
+        "y": 0.02
+      },
+      {
+        "x": 0.89,
+        "y": 0.02
+      },
+      {
+        "x": 0.99,
+        "y": 0.89
+      },
+      {
+        "x": 0.02,
+        "y": 0.89
+      },
+      {
+        "x": 0.12,
+        "y": 0.45
+      },
+      {
+        "x": 0.34,
+        "y": 0.25
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "19df0e9e160fdf44ecd73514af075cab7546a5532e73e9a287d80787555b1244",
+      "882bb107be3a6591677de7e0e440697566a72c537f6ba1146dd27ff58cdf011c",
+      "6e3c92f6618f9658beca2e783a67e279ffcd791d1eca7b96e540aa70c65c9afa",
+      "598388f6e302a2bfdc8b50a795468f7e88683c2430b740be4d6319eefe8959b5",
+      "57060be8f25b0bd637d20ae1918df262644a58f1d7ec13686eb8e58c189e16a4",
+      "854c14e54d25232b2cf9bcfa80ede19d7cee727a2f4658f08d846ee26236fee6",
+      "bea5778fc4fb1f71e95d690616c4705ed3051cce94f44fd21c00447225e993ec",
+      "a6ca2a92e53e9343290a694997991e12df4c99b3db35c547cf1c08da3aabc66d",
+      "159fb09ab7207738fd40f561a22b7294caf2c8df98fd2edb68feaa2538acbe20",
+      "d7e7ff3c7703fbb86eea127632b26ee3db2f7d2a76096411d33094ddf6970baf"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction approach, conservative central roadway; two glare-heavy night frames excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "119-sampled-road-v1",
+    "camera_id": "119",
+    "camera_view_id": "119-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "fac76f51959e46a41a93bf606fc32e796ce9ed5eaeb937b40425b7c37c23e405",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.03
+      },
+      {
+        "x": 0.65,
+        "y": 0.03
+      },
+      {
+        "x": 0.76,
+        "y": 0.58
+      },
+      {
+        "x": 0.2,
+        "y": 0.58
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "fac76f51959e46a41a93bf606fc32e796ce9ed5eaeb937b40425b7c37c23e405",
+      "04372c761b46b50b05ed2dc4a4fef9b09969932a95e098fe24062797ddf52814",
+      "957b0a2eb0a4e1533d233434c66a93ee64111a254935ff1bb61670cf5958663d",
+      "7b61f133f532546d286f8c764c6f44f711703294dbafb4ea77df371a7d9d5e65",
+      "5a257feba76d45f1cc2f0ada86b56d6cfb642298ce9cd74af22a11fa6d6b83f1",
+      "5a4a567b169dfc3cfdaae263d87416613259aadcc862a465f39bc297a99459e3",
+      "2ae93c115bd3043042bd26caa5e15ba8202e711fbee81070594aca9b95bf7208",
+      "55abd9e8dd917cb0170616e393ba1412b7788d11bbb88819e09cbe69db8e13a1",
+      "671b211c2300ba6bce18ec29a03a2bf58326623a01291bdf87ee4031cfc92053",
+      "0f797e9774060e11f9b17052f520b8324286f98b4be1fb639e0af3cf75ab2e92",
+      "f8576cdbb0f5fd181c270872e24e218ddee8426533158e9ba0ffeeba9713e1e2"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable view but foreground sign/gantry occludes lower roadway; count only road above obstruction. Hazy first frame excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "120-sampled-road-v1",
+    "camera_id": "120",
+    "camera_view_id": "120-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "251a852672c44fd1d15767b3e9966be0730b9ce0ce59d6c337de22bae3e6dfa3",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.26,
+        "y": 0.03
+      },
+      {
+        "x": 0.73,
+        "y": 0.03
+      },
+      {
+        "x": 1,
+        "y": 0.48
+      },
+      {
+        "x": 1,
+        "y": 0.89
+      },
+      {
+        "x": 0,
+        "y": 0.89
+      },
+      {
+        "x": 0,
+        "y": 0.38
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "251a852672c44fd1d15767b3e9966be0730b9ce0ce59d6c337de22bae3e6dfa3",
+      "4e95b8c43e81ae326bbc79df43b497e9d45ee0f5fa52bea624c3a0bb4cb03c49",
+      "4ba297a63802faef8f040f05b9df393de8ec3921d99cf65ff1616a1e6395bea3",
+      "06ddac32350898196304690bcb2ab1e727486de0471328a1f0898dfde2a5a49d",
+      "292d1375b98641e7ce3e69946555c50a6a6939671a716785b9548b38d5aaf4f5",
+      "4232b9d23a712cdd3d1d7966ba7f2d9211a6fef52d2629a4e8e5c1ab26c835cf",
+      "23367737babf3c8b12145ddb9438e9abbd8a465a769d676af34c63b7fccdb4a9",
+      "30f4fef85a3a67fb5f611aeca7a549b26d570c42f4f48ab932bb37ad476eb2f6",
+      "dc8ec35d44d10b02715433929499dc3b8e841257c6108a5e1e7c15d0f2eb658b",
+      "f4169db331c4ff7181b220581adf3c55d663f78baa8ecc3fba24665b4c682576",
+      "2f6822cd8c68660fa515c0eaa5f5eaed7f2f81271949b1944e8b1db49d69817b"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable open junction view; glare-heavy final night frame excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "123-sampled-road-v1",
+    "camera_id": "123",
+    "camera_view_id": "123-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "097e08fc358b2f1bba10a5973465cdbf1aacbc28c1610d8d0348ecbbcafefcae",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.08,
+        "y": 0.03
+      },
+      {
+        "x": 0.86,
+        "y": 0.03
+      },
+      {
+        "x": 0.97,
+        "y": 0.89
+      },
+      {
+        "x": 0.04,
+        "y": 0.89
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "097e08fc358b2f1bba10a5973465cdbf1aacbc28c1610d8d0348ecbbcafefcae",
+      "0cdce5b1857c4c79cead7efc0a62dbe7b7fe5ffb758e9a4ace49809174e75353",
+      "e6b0c860b8064cb347d3fa5bbb7eac31b2c1223ad811f9346abb2f85a29d8929",
+      "e67662715f0d182be8755453aa1e41303ea404cc10971287ff4738bc0b15bfd2",
+      "9c703e633cd091806a74e0833167b5a70c89dd8d1793af0fa1661fac9b0b8265",
+      "04be494f5319051068937f3137631e2adb1776940300da7dd89986a60efce6f4",
+      "e95ed21ea10fa933e516ae83afb06bda322d645ed4186d77b8571202c9d405e6",
+      "95077e6c7e32baacefaaa413ac5f011a5202c35818f0e4911dc2bc1c13392fd3",
+      "936f694a9277501f7d5df4431263fe984e376d91a27ee8717b53f92f61cfa925",
+      "587246fb14db89d13d1384f766290e1ebf9ce326a3c92e1cd2c93645c9d8b29a",
+      "fd19f59fd1e16c9a7e52468dd25c5b64fc219527a737ad85e2c0492b44b3adb1",
+      "57c69dd5095a594b88421a975fdd0cbc9d77524c0eae222f1de9ad89ce204404"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable close overhead approach. Lower clock strip and sidewalk edges excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "124-sampled-road-v1",
+    "camera_id": "124",
+    "camera_view_id": "124-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "59fe6ecdec47270a6f06d21a94e3a4fb1f6fc420bae13e7f0d3a41562561741f",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.05,
+        "y": 0.16
+      },
+      {
+        "x": 0.94,
+        "y": 0.16
+      },
+      {
+        "x": 0.98,
+        "y": 0.87
+      },
+      {
+        "x": 0.04,
+        "y": 0.87
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "59fe6ecdec47270a6f06d21a94e3a4fb1f6fc420bae13e7f0d3a41562561741f",
+      "cc1614161f276f72b0c0c5f6c076d4f33c29a881fa08a0aae7d5664bbc3e6692",
+      "c6ee578c3288a218f0a9e864a9969b63012a69199de5e83f5edb67c58bc13558",
+      "450927133f7eab5a274cec23be0656459ebbb033871bea0f2c92eb0ce819c418",
+      "7b03a48498577ca1fcb955b707837a06d3638d4491d2b049250b589f8487340e",
+      "deb2a4a734e9b21d6f3d39d39871ae96dacc6c79a2577251ec1946eb3551720a",
+      "92a8a05c54a950deb784d088a2e58387eb40309041e690f0f291360143979671",
+      "2f62e94335702bac2c4076d72fbbc30d00afa79c4f6107dd8a033a850cc9885c",
+      "bae738c2e8b0fd5a8d5f2ff241301949f3b201710791fce76305dd9ae56f1676",
+      "0de076fdb6ed01cda0c63c0f724730b5a680f63a79ccadb1f725d57109afa50a",
+      "48913f27ab8798ef918a642c845796fc31e6aa052a7719b78750c9b0cb3a8ce9"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction under flyover; upper structure and bottom overlay excluded. Severe final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "125-sampled-road-v1",
+    "camera_id": "125",
+    "camera_view_id": "125-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "5fc95a2df03d4e39f0aa79f84d33faf085ad1d83ac8e65b974243ff620e32bb1",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.05,
+        "y": 0.02
+      },
+      {
+        "x": 0.69,
+        "y": 0.02
+      },
+      {
+        "x": 0.93,
+        "y": 0.94
+      },
+      {
+        "x": 0.04,
+        "y": 0.94
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "5fc95a2df03d4e39f0aa79f84d33faf085ad1d83ac8e65b974243ff620e32bb1",
+      "653760676153b0fc5f9272e5df2362db34d4b0d3a179abcee3dd4cb0e5dcfdb6",
+      "21d8f2223196aba9f58eed4983c800fe2dd5256e7d9589c9d3b9142e3666fe6b",
+      "0444c3cf886bb8175aaa7b79f03be1a527b4940e7526b2d95b957982789a4c34",
+      "258e6ca4e4b466809a70f34472967dee7918f55330c2f313f49c77201736a2ad",
+      "20d0bcd82f321d59164b58b00defbe5e279fa93121a610f23953d8fbb2135d95",
+      "cb399029c9f3f7b886b123df728dc1a82980d1028af665aefd3776c5fa2cbe87",
+      "026f58c468f9d6ec5cf848f5fdec6368a744fa33df55ef8171c979b0a059db5e",
+      "d90748661de225baa225835414ad91bedce27a7bff323116ddb942969109babc",
+      "5b1fe400854bef45c1b75e9907fb74e77409f55bf61775a561469bc9ff6d128d",
+      "7379415523ffcf0f83762a7d22963ac21eb5a47b10289f02ef4c81ddee5d2534",
+      "d52940bfd883180d6a6eb542364453c84274ad51371355b75730418e9a6d26ed"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable elevated lane view; right building edge excluded. Heavy occlusion limits counting accuracy.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "126-sampled-road-v1",
+    "camera_id": "126",
+    "camera_view_id": "126-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "8b9f4df48d5fe5fd953b2ea36bd8fde7f032a4e3ac33df861d170ef056c43344",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.55,
+        "y": 0.03
+      },
+      {
+        "x": 0.68,
+        "y": 0.03
+      },
+      {
+        "x": 0.99,
+        "y": 0.94
+      },
+      {
+        "x": 0.17,
+        "y": 0.94
+      },
+      {
+        "x": 0.38,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "8b9f4df48d5fe5fd953b2ea36bd8fde7f032a4e3ac33df861d170ef056c43344",
+      "a2c10dcae31cb711fc844785725a7ade8fe239646288d99fd3c7a3bb9545481d",
+      "26b42ace8bbab90ee2fbe13ac4b18834d7eb9bfd9df7f34f36b8c547e12eb8e0",
+      "4612854a9c16b0b7a8c0d2ab7dbd1050d24406eba3758ddbd1c27f18b03a5f63",
+      "1eed7c4c64b2ffd09fa581729099d765bd05cdb893ccf33953d6c5ca0c09b158",
+      "278ba12d07c63290756c6d25079581256cbca171e84378630049c62a5ee0d67c",
+      "0cd55af85c673450fff7eed3de6bed7ee819998664271bdaf237bc245a68ad1e",
+      "d1472630e7cd55949b6d9c9b5bbce1f3931f974deb76def8c2638d50f7be453f",
+      "5e99997725493eb6b319425c1e07e8d45145b51694a4a891e40286b4932a49cd",
+      "8815a5174f7780519a920a01009304da5d222c0617d61e2ef7113c35268cb38b",
+      "d1b12d85ece2d6f98ed5b88eb9344a441233b73fafc8147f94754f9be3dd779f"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable hazy corridor; only near carriageway selected. Final severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "127-sampled-road-v1",
+    "camera_id": "127",
+    "camera_view_id": "127-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "36248eca05cc046fac95899c5fed5d1aa0b04476460cdef537bb7ecc1a95c5eb",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.3,
+        "y": 0.38
+      },
+      {
+        "x": 0.75,
+        "y": 0.38
+      },
+      {
+        "x": 0.97,
+        "y": 0.92
+      },
+      {
+        "x": 0.15,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "36248eca05cc046fac95899c5fed5d1aa0b04476460cdef537bb7ecc1a95c5eb",
+      "33c636d153b3cc2c4aea4fe7ee655f3f5d712dbf9574ae01a800e833867e9258",
+      "c1296daf2a7e9822f1f889885d2c9807f9c4017d8427aeec2ee93f4cf439ad11",
+      "ddf5d2989abf36a526b1b21df5eb7ffd27132db94deaf274864bfb37ec90dc14",
+      "34f5dd01b4eca4b000dd6cee5df67a190d891bdad5e7a33aba9af9795f7a52de",
+      "b4013db949cd4faf522268f0584f725b529b3bf9fa4ca10df0961d28d945fae6",
+      "2feec0e56b5b2521089e4878e29500cf905a9ec8c123e404390ba02aefa3323a",
+      "01f0708fdfd97453f22c77cb4f54187e79d480a2c44e4cc923d2dbb530cb7ad5",
+      "f195f99ca86c411551c367d393cbf63ecc2791c213b4059808a436d4ff69c473",
+      "bebe467c893f3f3a1ce65508ade05ace2e3271231e027ae45a6e902a1fac0d6a"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable approach; only road below footbridge selected to avoid bridge occlusion. Severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "135-sampled-road-v1",
+    "camera_id": "135",
+    "camera_view_id": "135-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "26eb915902bd109b23ff924687b2d0c8efbe602a8bdb2eae7f38858be9220c4d",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.06
+      },
+      {
+        "x": 0.63,
+        "y": 0.06
+      },
+      {
+        "x": 0.95,
+        "y": 0.93
+      },
+      {
+        "x": 0,
+        "y": 0.93
+      },
+      {
+        "x": 0,
+        "y": 0.57
+      },
+      {
+        "x": 0.22,
+        "y": 0.26
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "26eb915902bd109b23ff924687b2d0c8efbe602a8bdb2eae7f38858be9220c4d",
+      "386bfd21477f1d85821bb4249c7660807547afe2c700d8af46d3d791097acef5",
+      "06b106800b6a12700cc92a1e4dc94b4cd5e50feb4d2b1730f1e948b637253ffe",
+      "eb7b920910d3963953501a1de76744009f62939461650a23c171c3cf6a0302a6",
+      "3ffff6e7b894b2518b4c19e5164723cbf05cb0240904efdde74f6ddf0fbd61c4",
+      "ed2ef25a5e012fd8cfd4652605a32d34818ce839e2f0d9e0629a4cb25b875e87",
+      "47c8556521f19677324c4dc28977c22611fb3479cbe73f46f9c305564a01c591",
+      "eb4bff6904d395acbdc74aeffe9c48d470fd96fc478c6e85b49b769305e67910",
+      "079040836c51d15b5efcf199fcdbb8775c375f4d9de85eb2f5bd3af643357185",
+      "784e7e7a9ea70d8f5bf212f0ba00b861bfd217ef1d6a37f6c56918d518f4fd0a",
+      "e7859a5a5f0fe723536def5c03c32659f6d46740f95441e13c892ffb7ee1e51e",
+      "5d11a7efa19d33395ee8431e728d1990428281f0168de2202a44323f6fb4817f"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable broad divided arterial, both carriageways; edge greenery and clock strip excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "141-sampled-road-v1",
+    "camera_id": "141",
+    "camera_view_id": "141-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "a9e3660183ff2ee0f6da53136680ef81724e18ba4ebf50c53a141b8e48329424",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.52,
+        "y": 0.07
+      },
+      {
+        "x": 0.65,
+        "y": 0.07
+      },
+      {
+        "x": 0.96,
+        "y": 0.9
+      },
+      {
+        "x": 0.08,
+        "y": 0.9
+      },
+      {
+        "x": 0.36,
+        "y": 0.34
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "a9e3660183ff2ee0f6da53136680ef81724e18ba4ebf50c53a141b8e48329424",
+      "92695e0ddc7359dfb38393e556b0f441e181e87a0ee238e2535ae9f69c5892ff",
+      "d50f65fe1d21b056811a630ad9b1044a67ddb2a8d2f7ad4b8718a84bb8a7197d",
+      "f010cdeec96169cb30ecc28cfaa50374c8a0e35fdd724cb53b7fe53945adea77",
+      "9dfa0604d41a5a9222862f880805726194371c96a364df226954aa78f604a032",
+      "a635da36399ccc39f1163554a03a5ede2327c69ff1c5247199b9ba7c280e1199",
+      "c4e3cef9bfd84ba5f0bcb9f3ed7d20b1663b7e6402a74b2acf4a1abedc191cde",
+      "6e80c74eef014aa18a77f5ca5aafdebbf1597a4f96d90868a7701bc8d95d631c",
+      "f782ca51f00fdd83769d788e95331b1543e014df96755ad5bc78bb32922102c1"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway beside elevated road; opposite carriageway and vegetation excluded, severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "158-sampled-road-v1",
+    "camera_id": "158",
+    "camera_view_id": "158-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "7566e847b2da4e885a788aefd1709f4c4b803485148e6fc082e1bb112230f826",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.52,
+        "y": 0.02
+      },
+      {
+        "x": 0.69,
+        "y": 0.02
+      },
+      {
+        "x": 0.98,
+        "y": 0.94
+      },
+      {
+        "x": 0.08,
+        "y": 0.94
+      },
+      {
+        "x": 0.31,
+        "y": 0.35
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "7566e847b2da4e885a788aefd1709f4c4b803485148e6fc082e1bb112230f826",
+      "63ec71b1a962f3c6143fad65713b989560907569d4012c7d710294830de4a23a",
+      "b0a42ad805c92b6081cfaa36e633913c1a0d0f040b68d075ce0f94b679a33331",
+      "70cd4a181ea9bebbfbc525d655eee75af6e3991c929bda5eb0f28c436a6af6b7",
+      "c4896a7a99f5d31e96675b1b9d3d6928eab241f7e681d85b54a36b8a3f30fb48",
+      "f632548f4e08b8a499dc0ecc832f545936f671fd1535cad18220090bbb6eb1e1",
+      "13d6a7f23f12543ced38b94983091b60c6ea92cf8af74e7ebf5a631296702325",
+      "2f00a4603d479e95482be5034b344b889e0467dc39179ed8ab2cf8b574e411c8",
+      "60a2f94c8edf3c5aaea3160bcc3570ee7f1d343e134b66777a05abca3654376c",
+      "38ee46b99d588c93fbeb8a19af4f62e3c59ef81055848f72877ee10a746efaf9",
+      "ff9e22360aba7dc9f49bb28cc83424b1cefb3716513413521c3be77b20ef4920",
+      "c811d92fefa75b3739be6924bd035ff1f67d12e8ecd5614420aaccf3bc0f7244"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable divided-road view; near carriageway only, median and sidewalk excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "169-sampled-road-v1",
+    "camera_id": "169",
+    "camera_view_id": "169-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "6278ce6a370370e1e6d03d3e55b595f9a69f7b1913225e3594ffead5a83e49cd",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.49,
+        "y": 0.04
+      },
+      {
+        "x": 0.67,
+        "y": 0.04
+      },
+      {
+        "x": 0.88,
+        "y": 0.94
+      },
+      {
+        "x": 0.05,
+        "y": 0.94
+      },
+      {
+        "x": 0.26,
+        "y": 0.45
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "6278ce6a370370e1e6d03d3e55b595f9a69f7b1913225e3594ffead5a83e49cd",
+      "b025cde42c4bc34e0bcff410684ca8f15a3c06b84d8ae748141b2cd31c55f0e7",
+      "e16cc56c98a167679a141597112252b1c3d9230aa713d570e187586f4551fc31",
+      "0f456a7af0f649ad088e65c09b186eae71f3c95894e91ab58967225aff5d173d",
+      "7370aeec2c88918fd018728d6e5bb5f63b4769a5d403c69ce533045e46cc0439",
+      "74745d53f24f71de3fe14b79e4a78c69080f65262ac67caca2636769a51aa3dd",
+      "3a31f5f92c4d127395e127ac0372a2f1046da78f48d03a7dbdff78d7081d5149",
+      "4708b7802b160247a3c9d91193db86bf118abb273732c3c9f8cfe5559b07a47d",
+      "6bbb1c52fee4c221cac4df63d2ca9c8553df1a9e9517f9a8acf4530be958b5e0",
+      "931a919f68ffcd9a2dd4ea3c39dc225873944ab88179ed2ebef0764ff6bb4d78",
+      "5b09357d047805a79c00bb247e65f88d8637a679ac797dc587ba664c14175a4e",
+      "20d36e7a9a299979081c31b5bf307c77a0421e2150d61c8c704b69ff76e424c8"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable main carriageway; median planting and parked/service edge narrowed out.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "176-sampled-road-v1",
+    "camera_id": "176",
+    "camera_view_id": "176-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "f24fb885021f938c1ed34019ef2838ea8afc6bea37f12ee984c8408a09abb685",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.26,
+        "y": 0.22
+      },
+      {
+        "x": 0.67,
+        "y": 0.22
+      },
+      {
+        "x": 0.82,
+        "y": 0.93
+      },
+      {
+        "x": 0.1,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "f24fb885021f938c1ed34019ef2838ea8afc6bea37f12ee984c8408a09abb685",
+      "373744502743af2e4f7e111ec209614be7c332e682e84f423a153e68d641aaf0",
+      "24f70c376c86ae7e7ccb39796cd45e43d8feb1f6bfc3902ce78e129562f6f7f2",
+      "f1bf116e8cb03950463ba7ad44c090ad05fb7f95e6d92b58e23c443b63ba4916",
+      "1cb36e73b82f5a183fa89128b8dddc3a183f3be46b822366d92717396ce6637c",
+      "9334d3d8f3be2f6a9efe366c5bcacaf53d76407e4c163f5c50530935b509fbd2",
+      "a9c2da21d396b2b7463e1e35a8945c376cdaf58747d65a018693393313e4475b",
+      "d8341472f5291d2aa5730e0cfd2b6f3334c21f0ae363ee2565a00b8132ad5afb",
+      "1587ad0022d35f1438a64bfcb6b32dce09bf822881a8ee79c1f0b18f1bba3b2b"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable approach below elevated structure; road below station only. Severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "177-sampled-road-v1",
+    "camera_id": "177",
+    "camera_view_id": "177-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "6e20c380a61287a2e4c19c60f6a6051254b8db5278f14e053c3392e2a642c4cb",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.26,
+        "y": 0.02
+      },
+      {
+        "x": 0.67,
+        "y": 0.02
+      },
+      {
+        "x": 0.8,
+        "y": 0.93
+      },
+      {
+        "x": 0.04,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "6e20c380a61287a2e4c19c60f6a6051254b8db5278f14e053c3392e2a642c4cb",
+      "7d303a25e28dcf456e5ceabbaadbafcd4753ecbbe485fa30ace6b2b6cea12871",
+      "e89e75f8d5118002d8990b17586d6ef905d2a8d38529ccaee9b2f010a7c47719",
+      "dc6819d5ada3c6f658d30da12acc5d4de6956de441a400a654cbf29b6c4952ec",
+      "31adc464e3cead8fa23c0f222a5d944399c845579575f9dac42b1caad7c60dc2",
+      "31d958c06d4eb1a0c081e654ae8266618466f9d67448f5d1e0a956a52b1184ed",
+      "abddaa96220b54fccfe318a446f27f11fd9a4e94eb435b58c5e66bca65fd9815",
+      "76395779b7e9a777cc42f67910b46ed356db584b04a5e4f1f2240fe2cb690309",
+      "b83c71fa8ef5726140e44ca255863bda14ee2a61966c3781b7daa15627ddb3c7",
+      "6b4df68fa5b70c6a89cf4846608acec9f3a7d15d37865c41b8b8b4d3315a7f82",
+      "c28c47e6caaef47021c86e130c5cfa6c1a853ce4fb64f8dad96d4179a5cf51cd"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near lanes; right taxi/parking strip and left tree edge excluded. Final glare frame excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "178-sampled-road-v1",
+    "camera_id": "178",
+    "camera_view_id": "178-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "208ba8fad7a1cd5e68fd9dfc5f0a553d273cd5ec94f85f232e8402ea88815b56",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.52,
+        "y": 0.03
+      },
+      {
+        "x": 0.66,
+        "y": 0.03
+      },
+      {
+        "x": 0.87,
+        "y": 0.93
+      },
+      {
+        "x": 0.23,
+        "y": 0.93
+      },
+      {
+        "x": 0.37,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "208ba8fad7a1cd5e68fd9dfc5f0a553d273cd5ec94f85f232e8402ea88815b56",
+      "8313ed4b3869b6868ad371487edd0e27284a4520a2384f2fb299a6b246baa6b9",
+      "f59f913c897679345ac92a9c4123857ff0928d2cb8f89b7c4baf563f2e754a58",
+      "2afd47b68d304b7e4adb4eb49a0a78beba98c325d527547e75e7b374efcae4fb",
+      "e66ccd458e03a18a7ad4d64c397998f588ba762c24b7f1b16f4b91289e56d300",
+      "ba884597ec7069dd49575fa28b91737a7232a64e256e437dbecd539a9fec9a23",
+      "4e1ba4bc2d40e3fb57a32932b0d62ba1cda26f57e0e20ece43e7791d1de1af39",
+      "7c6c95ea06906dbb21a41fb1a949cbb2de35b5e285e1aea0d7959a8dbab4dd7b",
+      "d6265fbebd0bb0316d2c3c6050a9290492badb68aae0e39889a78f8d9b3caba6",
+      "08cac2b90b19d28990e0ee077a7515b0802ce06fb7e2e11a2d1b0c7add3cc3e9"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway beside elevated pillar; median/pillar/sidewalk excluded. Severe glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "179-sampled-road-v1",
+    "camera_id": "179",
+    "camera_view_id": "179-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "7876f3ebb9fcbd5a8a2ce2886a960e53a67c26d283b08aeab876b304b5a2ed73",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.45,
+        "y": 0.02
+      },
+      {
+        "x": 0.66,
+        "y": 0.02
+      },
+      {
+        "x": 0.88,
+        "y": 0.93
+      },
+      {
+        "x": 0.24,
+        "y": 0.93
+      },
+      {
+        "x": 0.3,
+        "y": 0.42
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "7876f3ebb9fcbd5a8a2ce2886a960e53a67c26d283b08aeab876b304b5a2ed73",
+      "5cc2de6d2b45f7604fcc6787195016066ee7dc8dc7026e76ca804a0cd42a30f8",
+      "da13e4870a33372aa35637348297487145f43368ee8ba5f2b43603087ad6e1a9",
+      "6b565e3d57316401384d689613df8ba9a529687324552825a2fae27d3604bff1",
+      "d44b676dbbfbdfac62151cab11e8c98a60bed725d5dcd19662dc85f13d9d298a",
+      "6ccdbc72d1818d141c3f20450ba86f23cd6a7bebb0c801658909558e69c49056",
+      "34b7d13a93c7b9305ef4889d412d0ab96981fef88d564c2314e3752acd92d6e7",
+      "73cb36df2ecda3e4aecadb06f68cbf3ba26d886b028119c858b8903c58c20615",
+      "e5e5f17f5c6181fb79ac028f138b9b4b14555e481dbbd640f6f34e0223de45c4",
+      "1011f95f2c731b63a79bbf24e3c44d0b2eaea962eb26ac2e553c8b281246b275",
+      "b1a95de3cbfecd10496fe6a7679fb780390dea75b7125448230fb0062252c04a"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable three-lane approach; hospital driveway and sidewalk excluded. Severe final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "186-sampled-road-v1",
+    "camera_id": "186",
+    "camera_view_id": "186-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "303f731f5be10f0b0650225c024130242e6adfd703b3b6944bd42488f5668847",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.36,
+        "y": 0.05
+      },
+      {
+        "x": 0.6,
+        "y": 0.05
+      },
+      {
+        "x": 0.84,
+        "y": 0.92
+      },
+      {
+        "x": 0.03,
+        "y": 0.92
+      },
+      {
+        "x": 0.16,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "303f731f5be10f0b0650225c024130242e6adfd703b3b6944bd42488f5668847",
+      "510f3eb379542639e25221eefd09ba60f418bb52cada4d0f82bd30848c507549",
+      "2592b971f1285b17de0c3b145aad35f2bdfcb7da7706b51a2b6cb00b0c2b587c",
+      "441de676afa6bc9780bda1d8f5d1447da017dbcb39c16bbd9c2c2def4f624a11",
+      "48ee9e3310fb6f7a52d347cc8347dc4ad3eba2cf23e5d55f29a8e67c30afc10f",
+      "70bd89d0c4818f1db61c5c824488f3c1805d88a0b37b95b1d9433662c7569488",
+      "4467894b029416f149a50ac3e22f81e6b58f59783af261ca59875d42756dce2b",
+      "1eb89f017684f0b49808f6cf0c01fcc13097f57e96d8541ccfa93cb66d96b3e4",
+      "70e19d852edd4aac0440d22d506f0836feb93d9f2d36e314d7802d005f0619fc",
+      "97542c0baf5ee6d9c654c32f03f731a352abba97476a758d8e88afe22b1351d6",
+      "e8cb9d43ec12c6e260d6e76e0a0fb4b9775caba152dae1524cecef6553ade77c"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable arterial approach; vegetation, bus-stop edge and clock strip excluded. Final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "188-sampled-road-v1",
+    "camera_id": "188",
+    "camera_view_id": "188-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "47e7486cfc6231e681c918f327986337034fcb39ca419021f4e7c275a7ed507a",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.3,
+        "y": 0.03
+      },
+      {
+        "x": 0.7,
+        "y": 0.03
+      },
+      {
+        "x": 0.99,
+        "y": 0.93
+      },
+      {
+        "x": 0.25,
+        "y": 0.93
+      },
+      {
+        "x": 0.3,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "47e7486cfc6231e681c918f327986337034fcb39ca419021f4e7c275a7ed507a",
+      "62cd436ab92f42193c4e81cc59a0c570c238572b6393e078a315d03606255f63",
+      "c3b261ad64930668846828e3e12afbf5167c1fd7614cd837d233fd0cc8918c62",
+      "2f8b33d34c94e5f14d03cae46c1c3952b2ec6d5ada58a3fccc981a36694bcdd4",
+      "ecc52dd28f5374739cdfd82bf43c219110bde0307fe7d61688af2249948833ce",
+      "06015da36e3cb22dc29f2790b78d08111224d1d1ab0999ce571d72033307c21a",
+      "1259e9332837729c81be6c7213b4b45deb4f0841be8e9644e16e1244e70c2dc4",
+      "af10d2634d9eda6e5c8069d8323e6ad16d391f8bc95b09e85543e27e4a660abd",
+      "d7c3390af607c91ed9f6b9452339b3ae68b398c005dcbf82e36cef53c9594c11",
+      "e9bd6053001d35b5c9ebc3a9987e617955e6f49d1faec812d214bbf7e34ea1e7",
+      "d59b866dfe1a67251ca98534e6f949dcbaacb35f1d39c0be0d075fec919fd62d"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable broad carriageway; left parked-edge strip narrowed out. Final night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "194-sampled-road-v1",
+    "camera_id": "194",
+    "camera_view_id": "194-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "1bb447d0ed8c4e0b471920ce34dbbcd9b5e2e8525cc8c4b5951abd0b0780d9bc",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.55,
+        "y": 0.03
+      },
+      {
+        "x": 0.76,
+        "y": 0.03
+      },
+      {
+        "x": 0.99,
+        "y": 0.93
+      },
+      {
+        "x": 0.12,
+        "y": 0.93
+      },
+      {
+        "x": 0.34,
+        "y": 0.42
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "1bb447d0ed8c4e0b471920ce34dbbcd9b5e2e8525cc8c4b5951abd0b0780d9bc",
+      "4c2916bfe6140a5fa9c072aee81307837aa7f5e0d0af8b2f21521ac5d5d7ce74",
+      "fd35fb2e303e9a150fd9f8d3a5c51720d7ebfef67e9cf3fc605525cfbc977327",
+      "70232da40ef819353290fa9a60a9c1bb3ec725fb743b85d9df52bf0c008c929a",
+      "e927825b0379e07bdf48182994d4911a7ccfbc239294d42649d2dd889e07cdda",
+      "0502b802f8dae7492da2c2199f16592ac90129d43b69a3b02a46080075f08e65",
+      "288c5974c246c9790acf191e42afc3ad41a50f38690627c2b34c917d97a4d2e7",
+      "0cfeec679bf5d29b97945950e076a6feb11ae186b617a29b89261cd11d496b93",
+      "666e7ba3487f6e376ab6ed09b4729e2defe184c7e25596d134cff429ec729734",
+      "2067dea3936ca163058850236f5aab20ff4a20f2016d88e7beb9270e20c7901e",
+      "18a3f4d1a1f4eb964b7bd4768728dd5dd82b76a12836e053a3458625c50394af"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway; opposite carriageway and median striped zone excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "206-sampled-road-v1",
+    "camera_id": "206",
+    "camera_view_id": "206-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e3b52151f883c15657b023b440cf07abae7a57260415f6b6d30d6fb922a0924f",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.46,
+        "y": 0.03
+      },
+      {
+        "x": 0.6,
+        "y": 0.03
+      },
+      {
+        "x": 0.94,
+        "y": 0.93
+      },
+      {
+        "x": 0.1,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e3b52151f883c15657b023b440cf07abae7a57260415f6b6d30d6fb922a0924f",
+      "7734e69f88ff66721911bfcb34be82373c34bc798ec22351a355e95ae2e4d72e",
+      "f728ea02bb09843e5d075b8595f4f707cf79a6fb81b396f45b6af084f60b49df",
+      "902eaf34c66b9a73f93e3d9475025c114c145955ab53195c758e5c03ac4b1fc3",
+      "cf5b1de29f8d10d8d4874bed64e8e0cb6844a6610835f90e600852ec6863f8ed",
+      "6bf4f4a8027d652f0ca6b9a9fca1e0ad988b0b61438ab9121cd4bff0b29dcdc0",
+      "f3e924890cc445d94dc17916821f9aceb8b29fcc5883d34312af84699c2cca5c",
+      "9757a332bda649e0ab0b40e1c5c7bc8efd16bd9877c441ca69c0c24e0d6da643",
+      "0421b8094ae40c4a31e0e1bc195966726c63f3bdf7a225a7297a3348c3b7fb0d"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable corridor but strong compression artifacts; geometry approved only for sampled daytime frames, pending detector validation.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "211-sampled-road-v1",
+    "camera_id": "211",
+    "camera_view_id": "211-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "35f0a099e4e3ad8e5664eb7a8298ba3d93f60b3ac46966c7e0e39455340aaddb",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.48,
+        "y": 0.03
+      },
+      {
+        "x": 0.62,
+        "y": 0.03
+      },
+      {
+        "x": 0.95,
+        "y": 0.86
+      },
+      {
+        "x": 0.12,
+        "y": 0.86
+      },
+      {
+        "x": 0.32,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "35f0a099e4e3ad8e5664eb7a8298ba3d93f60b3ac46966c7e0e39455340aaddb",
+      "fc170d02217286539e8b6da6b3c8583075913110cda654e8486191de26e643fd",
+      "c28cb61aeb1969e4d9c9de4de4d1a8368b35c90aacac9e38dc4396a1965b44cf",
+      "4254c0bc512cd1bbb6e9a2c0d6a9a6cdfcc9b54f172ab6b362e83e88b012bd0d",
+      "15c482f1b60e20d67788b44d1af36acee8d85204d463f4c6e782c5d85af75149",
+      "10af6452970aef13dd3c4f9e991d516dfba0e143372332c457116e8f90e193d2",
+      "0a095f11fa7a03e566e664e2f2818580804f756e118039c9da346888bc365332",
+      "d91d0dd45a30127462fe6fb29d45b5a7ddfcd85fcedbd952d0cf3568513f0ba7",
+      "d4b54723dc00b7dff23e8b4bfe05811c7f2a980940b956e2acd7ed57d549087c",
+      "074bec9e7b2e04e1121d9de5f40777594db903874b31d91976211e07807aa159"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway; sidewalk, median and lower overlay excluded. Strong night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "212-sampled-road-v1",
+    "camera_id": "212",
+    "camera_view_id": "212-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "781de4768bbd2c487c85052c544b3a82a155f2c4f86b0a2b71b82ede177b07cc",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.43,
+        "y": 0.03
+      },
+      {
+        "x": 0.61,
+        "y": 0.03
+      },
+      {
+        "x": 0.99,
+        "y": 0.94
+      },
+      {
+        "x": 0.07,
+        "y": 0.94
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "781de4768bbd2c487c85052c544b3a82a155f2c4f86b0a2b71b82ede177b07cc",
+      "df416014f8bbfaedb1ae6246d146d0bc0f04d98119bc0e379d257cb76ce2f475",
+      "85aaa90aad339e69a92999fea3bb35a04a3e480b2a237e44d58c1356f237e03c",
+      "643fd03a430ef694cbee0c14aca6ca9d150c5d8e4636b28c116114f3df31a9fd",
+      "0e3780ff08eb72a7198311acdd4edd69a47a79870888dc45c7c77652b0d980c8",
+      "f9f9ce094a5117c600779dd9308587086e1c5707e8f793b83997047395924635",
+      "e5c36a7f6159402b0be49ee245520f8249b42471493632e5a0ffc62d1ce08bfa",
+      "8f041291e28ab14e6b67fff83f39f8703f67f423a1a9be6fadb269c6383de2be",
+      "1afa015b1a87309a998e81e04972310e6dacda2143589beb82e9be256fc2a34b",
+      "3ef5f68e083cb7b386f406931d5dd2f30da14399a4de845770ed8f7501d2f623",
+      "006a23ef79a560901b719f2d56d0f659166f3e3c4f30f39ae76edc2554893531"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable corridor. Embedded overlay clock shows 1970; use filename acquisition time only. Final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "215-sampled-road-v1",
+    "camera_id": "215",
+    "camera_view_id": "215-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "99462cf40696a1916d6bbeebaa406449cb36d7b6bce10d45771282a9208459b7",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.52,
+        "y": 0.03
+      },
+      {
+        "x": 0.67,
+        "y": 0.03
+      },
+      {
+        "x": 0.98,
+        "y": 0.93
+      },
+      {
+        "x": 0.2,
+        "y": 0.93
+      },
+      {
+        "x": 0.33,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "99462cf40696a1916d6bbeebaa406449cb36d7b6bce10d45771282a9208459b7",
+      "3b890d0d35d335a69d002c803a781c60c943ee34b87fa1869fcfba12c4d9ec77",
+      "fb5f274d51d48bfc17cd6ec998f3672bb0e444cd0eeeecba4eff5db07e47cd65",
+      "9ef19aeb287c45df62ccb36b599c251f56a6b65d570d7f8a452deab6c2cf5691",
+      "352ae199d28575b9252b4fe932cc2dc706b711a160202331c4431b766faa6e9b",
+      "7b91ec1b7afc1a13d311abd6ecc9cbec34287f029c00c3b16169aff3376c7c0a",
+      "6cade0a7048c125d9c3dd7e0c1a27aa83a785dc3dc40563c0edcef99261e07f3",
+      "4c4c29ca6e7b2f590ee7a00b9c21790532775d9da9e197f6f24d9c300daab16e",
+      "23ff1d9a311b34dd36176a95ec5d294135f57d71f5ed8224339a38f0da674b76",
+      "579198ea8af13a3301b6a94e5ffaa53aae8eab011e6acd70320ee769a468ce5b"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable main approach; right sidewalk/parking and left trees excluded. Severe glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "219-sampled-road-v1",
+    "camera_id": "219",
+    "camera_view_id": "219-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "c8cdde8ad9ca226cc9c98ec89a5a06606ce7f5f6707ce2a4ba04e6bf08003260",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.3,
+        "y": 0.3
+      },
+      {
+        "x": 0.7,
+        "y": 0.3
+      },
+      {
+        "x": 0.99,
+        "y": 0.92
+      },
+      {
+        "x": 0.06,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "c8cdde8ad9ca226cc9c98ec89a5a06606ce7f5f6707ce2a4ba04e6bf08003260",
+      "97ec4f93bc355f8cf5485a91d51f092074870a180aa6a0245123f4e61d0c7d45",
+      "d6d244013adb2aa9535f9f5afc61586e5cd063d5c35adeff3c7e68e5aa9005ac",
+      "0e5c91c0ae148e6d57c579f0c3aec691cab22d3015a52719842aa15338c6c190",
+      "fa03fccd59bd5fddeef454ead5cb97878ff75cbbb1c8bc5ef813a2c13d782f48",
+      "a9b01f487974eb86dc15a05bf00c7a56a534a23c298d35d87de1640198e0f02a",
+      "946679ddf6c63d3cb515d7f3ac9ddb9d5b4b99ce25fcf7c826f5af5e5777f981",
+      "5fb198b8e27f06d29180572cde598e500f4431f5c740332133d64989203fb5bb",
+      "831a07332287ae81f001611af631a2bb5364ef5067efcfdf9dad513fe88a7970",
+      "6e2a1ae9c244e015f5504932c954171630ec44ece90fe0b9d1936d32b76baa92"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable approach; road below footbridge only, bridge and clock strip excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "224-sampled-road-v1",
+    "camera_id": "224",
+    "camera_view_id": "224-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "4d9ba4be7a5aec953f15eb486bd5eb3638fe7060b70621ab2b72946c56a4f6f3",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.45,
+        "y": 0.05
+      },
+      {
+        "x": 0.62,
+        "y": 0.05
+      },
+      {
+        "x": 0.95,
+        "y": 0.93
+      },
+      {
+        "x": 0.09,
+        "y": 0.93
+      },
+      {
+        "x": 0.29,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "4d9ba4be7a5aec953f15eb486bd5eb3638fe7060b70621ab2b72946c56a4f6f3",
+      "59666d1413fa6820ebfb4dd61f52f740d81b7dc8a1c024f7ef7efeec132dd845",
+      "69d49bb41f565d9fefa7861c78664ed4ca72f9cd124ddd68c6d76d15a88b8629",
+      "2dff7595b2f32bc0071c229f58f8135fa08cc72cd951749ed9c6b4088e742fcf",
+      "049e1182ed637ef23475cf380dd90e0623efc0e422cc344414f700b31b2f326e",
+      "45d740d46e341e1709ff9f64f95d68ae967943d701722f56cf06914120188ee7",
+      "ef947203edd391de12771697b31581d63ebf58a3bd35d1b00cd5a174d7dca926",
+      "7e711e16e4a7d4a7aff28f11decf68aefafc64850e1cab6b7503ec1f46d10a79",
+      "7c3d23805ef832f50209d7cf8856e27122cee79d2f3471df3bdf2a3dc70b9c37",
+      "66653702702216cc4726796cb5700a4f825359ce2ad64ebc6fb63833386eb06e"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway; median planting and sidewalk excluded. Severe glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "225-sampled-road-v1",
+    "camera_id": "225",
+    "camera_view_id": "225-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "78a528f08522c3e617c8818be15640459bfe9711c55973c59c6e878aecbfebce",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.48,
+        "y": 0.03
+      },
+      {
+        "x": 0.64,
+        "y": 0.03
+      },
+      {
+        "x": 0.97,
+        "y": 0.93
+      },
+      {
+        "x": 0.09,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "78a528f08522c3e617c8818be15640459bfe9711c55973c59c6e878aecbfebce",
+      "267ec646a273e7e1e1347cc7f8ea969e144e8c1d95c619b8c88c252f40aad897",
+      "b9c03251d51ae8284fc6c8843f73844966ada0acb75014641f3d197b74ed2ab4",
+      "69b94ac4dffa5327b5d72a278bb547ef679eac585e221018019b2f41ae9736df",
+      "7b6dd80e745849f0b6f0c94c58192e957bc1e317457b0519d8ce1f39ef08156f",
+      "592a1e6355bbcdd40c8c53c6da487a032542948a04f55ee5a32d6ac972c7b597",
+      "28b94da28d65601dc53aafaed7173ac97f54f1ea1b564489801dc5765a57bcfa",
+      "c9eb59e7b98153091b00c799b420112d99c2eaa52d3c7abce8463975ba41b00c",
+      "1679783d20f5d808d6f13e47bfc83d4fa89c57d3f40a985730352db843266852",
+      "bedab4f314a8f67c4917a7b142059761ef215be9fb52a282bcb4424314ca7f12",
+      "5d2ef8be5b542e278717d380511d211dee64df1081fa247ae1bec62394bab254"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway; sidewalks and median excluded. Final night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "228-sampled-road-v1",
+    "camera_id": "228",
+    "camera_view_id": "228-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e96e3258be42690c4315820d5bbf37b09d58d9e79c63476f71aae4dcfdffab21",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.33,
+        "y": 0.03
+      },
+      {
+        "x": 0.53,
+        "y": 0.03
+      },
+      {
+        "x": 0.51,
+        "y": 0.91
+      },
+      {
+        "x": 0,
+        "y": 0.91
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e96e3258be42690c4315820d5bbf37b09d58d9e79c63476f71aae4dcfdffab21",
+      "e7a5b0539c41faf9a56866cbbbcb881ff4087635e2aa087090f87e20b6e6608c",
+      "b583b148af3aca25b27f5796380e7021fca365995455ae513176bbf8e8ec6c54",
+      "6c156a057474f7d0fee3232e9e4baebe8dbcfa32b70da11213a86b061de2e9b9",
+      "40287c500c59b91bf8ab146ef3a0521069ecd6d227b742806dc92eb9f4e8fbf3",
+      "96894b4d9b5f381cfc6b88cc2a2d95f79fcbf61c79a3bf21a85c289d1d45643c",
+      "82c874fac1506175d8bd492e531ba789f94dcab9b6c920238102b4878c903e31",
+      "3cb73fcc7019268880e43c451638b8f3ac1302797517fac3fe84d58ac08afe38",
+      "f2d89db95b57f883866a933402a4fa92762538a3c78f5bc597d42268e73e9808",
+      "51a69835b28086c06f6d308295a3582ecdc9beca333fbb038e0960bbb0a79d63",
+      "8d50bfb876f58b816312285b97cac7284bfb11d66b8169d0bd7559c94dca79e2"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable narrow corridor; only roadway left of foreground fence/barrier selected. Sidewalk and pedestrian crowd excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "230-sampled-road-v1",
+    "camera_id": "230",
+    "camera_view_id": "230-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "d38900b21ced90959ca570a9bd44cdc52c1e70e079f8b6be082bb6e4ac1a8cb8",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.5,
+        "y": 0.05
+      },
+      {
+        "x": 0.65,
+        "y": 0.05
+      },
+      {
+        "x": 0.98,
+        "y": 0.94
+      },
+      {
+        "x": 0.03,
+        "y": 0.94
+      },
+      {
+        "x": 0.26,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "d38900b21ced90959ca570a9bd44cdc52c1e70e079f8b6be082bb6e4ac1a8cb8",
+      "c6b334d1ec05c5729efd3051be9a4dbfad08ccc3633db11b0c3d3b9b9a72a1e7",
+      "32e694f11d2f85ade416f4e201f877403d0a98cfc11278d4aeb5930e10fb5b50",
+      "02397a3b7c14e0b851ccf06e5198c82c58dbc2fed8323e3322b8db622cf2e2d4",
+      "79c86de4672ffdec3290a08c796edb1dbf3b03f054210b3dd7858289a4dd8c4c",
+      "b9936c566c5e7d7bb8ceeb74aab00280e796dcc13186086363ad54c0108d8ecb",
+      "36ebaa69133e4ae4b2a1da1136e697833cc4bdda05cb0143f6e59d945f80750c",
+      "f3dfde222968c9eb287a9eda1df81f3f8f53244a07613734fb68424379f81a39",
+      "c8a038b6e7f7a7e343ad1752cc1fae2bbf34f8b4820775513efadd6d3bb7c71e",
+      "f2e3e30bf1777446d0b7218a0c5cd830a5e8b5bc0cf16321fbea384ae32ff5fd",
+      "66f23f6dba77990bce7a52af091bf2ea68316d43625126fafc9d4355672d89ba"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable tree-lined street, both roadway directions; sidewalks and final rain/glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "233-sampled-road-v1",
+    "camera_id": "233",
+    "camera_view_id": "233-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e024c23e4ae6aca08fc1ffeaa74593abe5acb1bc7975477ae031dcef4f053c1e",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.32,
+        "y": 0.03
+      },
+      {
+        "x": 0.64,
+        "y": 0.03
+      },
+      {
+        "x": 0.95,
+        "y": 0.91
+      },
+      {
+        "x": 0.12,
+        "y": 0.91
+      },
+      {
+        "x": 0.16,
+        "y": 0.45
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e024c23e4ae6aca08fc1ffeaa74593abe5acb1bc7975477ae031dcef4f053c1e",
+      "de543724ebdc83079dd7b3e3679aa00013d5d4419a78c9f7583a9b0ac6a01910",
+      "fa7307bce0df9aabc0f9c2db6e8d0bf77167afa94a7b9656084347041a392c04",
+      "335f5d7773a5babc5f4d14a31fd08fcef7fb7ab15fa8daa6054a8fcf81d604e8",
+      "5bc3e32cd8a733d87eb174d420f6fe4a308f339d70ff21e878c881b54b107962",
+      "6d5d3709b2373b682d92b8f2b6aa1e169dd048f2ebfc813336fe3f5ac1a02c9d",
+      "63c0a000d09e597ff2fe5eda896a6a64e68dd4bb11b488f73d8452de66b57846",
+      "f720546c275a1a2e181747a159df0fa0fe3a85756b7587aedcb5085aff70b035",
+      "21cfaf0f8f7ff2e98383d09a3ee3171747319ab8c07d76a7262b039e08fad30b",
+      "72f4d9bbd27e65247694ca62876d80a003725ba57fb5386e3262dc970a108ce7",
+      "871c0b80386d6970c5297991f85ab6d358a0d57a4a31e46a55063abfcd34438b",
+      "d2444e7d4db4cce99194b65a97be253fac8d312af934d416223191272cf580db"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable bridge/junction approach; railing and landscaped edges excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "250-sampled-road-v1",
+    "camera_id": "250",
+    "camera_view_id": "250-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "7ed86804cafd98c6d45ac32f140455dfe048af5119cb0521b6bffa5edb1c3101",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.2,
+        "y": 0.42
+      },
+      {
+        "x": 0.75,
+        "y": 0.42
+      },
+      {
+        "x": 0.98,
+        "y": 0.94
+      },
+      {
+        "x": 0.05,
+        "y": 0.94
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "7ed86804cafd98c6d45ac32f140455dfe048af5119cb0521b6bffa5edb1c3101",
+      "5d0619b259d8a3e986e73cea57cdcbc9072b718c4835b9e5b02c335b88e6c96c",
+      "b6761e891329ab8aed1253d916be2c6379b5667b9e595a622d1fff3c0a5733f3",
+      "2b4ca1c2b91e0d916e3dce1f9b80465e6ffffcf7718c6becf03c32f015842d4a",
+      "63b40e13979fa94218f62a5194d6757dab12d320225dcf030faf648c2cd1cd8d",
+      "a46954747c3ad444ec2e5b54aee6743b504fb905dd3eb7920006af9bba4db038",
+      "40aaea6379abcee6bde29203265a7dab3b9a13fcb67021d5b96dc7984164f870",
+      "f577c70b8fd2efabee287fe050086636c43508abb964e563f8c4bc46b373d204",
+      "145b61ea63e70e0ec10dab46997b949975187f2217fbc6d69ede61119af5caca",
+      "309631cfb8ed7f3f911a4a9a4232bc1423a3ebddb38155e8dfc4b87fc57d8387",
+      "7b84ba447ed2eeee62c279fbc1ff51772482aa2dfb452d463723df3021f49464",
+      "cdfc8e65b47fc8c7858d87b2f4ca78c7b25b96a00b903a6f36415ff29b7540db"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable street view; only roadway below foreground wire/footbridge clutter selected.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "251-sampled-road-v1",
+    "camera_id": "251",
+    "camera_view_id": "251-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "498fcc183910bb0b52bf40ccc8b474c649714622d067c8ee2c911d02322d7be4",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.26,
+        "y": 0.02
+      },
+      {
+        "x": 0.9,
+        "y": 0.02
+      },
+      {
+        "x": 1,
+        "y": 0.92
+      },
+      {
+        "x": 0,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "498fcc183910bb0b52bf40ccc8b474c649714622d067c8ee2c911d02322d7be4",
+      "219ff7875399a97c9ae2b89fc7b01246a80cb9a3e989d40da31714d07f59c6ef",
+      "33e9228c203030b74c01896c6cf73a7b66e698e6ff59f004d8f06aed3995eac7",
+      "c7a6caf740e01e3fefbdf35a905b940946be1dcd3680fa504748def942017467",
+      "2bf77b9f8a60080b8211e9e38fd5e44f2568305fcc03b472d2fdabf35cc3af72",
+      "7940ee4a46faf5816e53667ae9e901a2e1b3156b30f4f8696456e0b91026516a",
+      "d29db8cba3e7a243f0b8cdc61524b3cb5d728b619279511d27b1e371978adb22",
+      "e864bfcfaaf96934cc320670515eba05264242a4a1824e4eabc16e79eead3393",
+      "24d8aa0addfe554823adf1e25eead86148439300cd826820af89b0641e3b00fe",
+      "3ce031b117c304f5ed1718f88f45e86d5e64b2c5ea66a29229c4743ef1180153",
+      "6bf02e9c7121ca4511bafa5397f03be4b68b945351ed6da366ad8ee8a2719bb5"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable broad road; source overlay date is invalid/1970, use acquisition metadata. Final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "256-sampled-road-v1",
+    "camera_id": "256",
+    "camera_view_id": "256-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "331349961c63f8c35b7fb4e03fb5155fd26ffa65e36701c337d7b791d0c01413",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.42,
+        "y": 0.05
+      },
+      {
+        "x": 0.66,
+        "y": 0.05
+      },
+      {
+        "x": 0.98,
+        "y": 0.91
+      },
+      {
+        "x": 0.07,
+        "y": 0.91
+      },
+      {
+        "x": 0.27,
+        "y": 0.35
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "331349961c63f8c35b7fb4e03fb5155fd26ffa65e36701c337d7b791d0c01413",
+      "2498e9cdac695e8950f050eb525ed7787dddea7bd509ac43741f7764bac4742f",
+      "cb92eb176902d81f78f491eca74d96337e920a6fffaac9eb0a3e0378bf312438",
+      "f8b77aafc81435f588fecb70ddf6f2b612ee3455d77e183ce80e444ffdb43533",
+      "dce33a79299d2136940c50cee0a4e5b0a47eb05f36e5cf507650ba357e18f39e",
+      "861a593f961dfb48a2ef22a7a21ab588fc2e515a6b3a4b99b037ba5c5edafd31",
+      "7fdf80156bf41b2cf7369ed8242983910f1785ef4c7e7033dacaf8fce62dea6f",
+      "63d925a676f64d163f3651fa24f176b307335486d96c477eec1d40d1165afd52",
+      "8bf1d23c4c4b00fbb5dfe2264886c5dc8ac2122a3db733ad98ebae89e39015b0"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable geometry with haze/compression; sampled daytime roadway only, severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "277-sampled-road-v1",
+    "camera_id": "277",
+    "camera_view_id": "277-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "be136993d021682a0f2566219cb4c4160fae1e5e57e6ecd071ac59e22ccdda43",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.05,
+        "y": 0.12
+      },
+      {
+        "x": 0.92,
+        "y": 0.12
+      },
+      {
+        "x": 0.89,
+        "y": 0.78
+      },
+      {
+        "x": 0.02,
+        "y": 0.84
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "be136993d021682a0f2566219cb4c4160fae1e5e57e6ecd071ac59e22ccdda43",
+      "ea2c63613316b93aae3ec80b22d575c790bbcf89f356b3b346277ef1daab4a61",
+      "272d06d8f23299b7169a345782c050db32cd67bdace09d52a462e17bc5253d8e",
+      "daf652f71248e253665af87079ce6899a0784c98da8f58c1b4cb94483825ec7f",
+      "035376447516f4e189597440c171854a311a7795a58a73c1b05c36d1d231e350",
+      "9066a384d463090b8f9eba2dae884c44d83dadaaf2fe1194c5a18524f40bde15",
+      "2c6029a26dfd603ad0c231393a032536f9135430068ff527aea2c263041594c3",
+      "5b5e3a17a06f926ea0d55d771c4c954d67250ec9d0ce520cdda5eea1dc2e1b1a",
+      "f773717a812c16a2d0dd16becf09f4cd476298f71266efba46f1b0613ef59848",
+      "4ed8f8009c5df0e861f98e62f6ee6b09df842b6c625aa22df3ccafae0ff0a84b",
+      "7b4524f64bc56b6ff8a0c8645355cc102f31b6cf00c1786554fceb89848528a8"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction view; exclude foreground rooftop, side facade and lower timestamp. Final severe glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "301-sampled-road-v1",
+    "camera_id": "301",
+    "camera_view_id": "301-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "c6c8b1b72dd2fa0b30d2ef4d6b67a40a2fffc17a20e2f4dba52b31d871151238",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.65,
+        "y": 0.02
+      },
+      {
+        "x": 1,
+        "y": 0.02
+      },
+      {
+        "x": 1,
+        "y": 0.94
+      },
+      {
+        "x": 0.76,
+        "y": 0.94
+      },
+      {
+        "x": 0.68,
+        "y": 0.5
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "c6c8b1b72dd2fa0b30d2ef4d6b67a40a2fffc17a20e2f4dba52b31d871151238",
+      "07b919b227d77e54f20e56d1b658b864d131c3be1fee2687292fd4f3348a1466",
+      "014708709d69a0f0609c7d8ef76cfd30a66fa776e01efbe2f190b0831157f822",
+      "e2b763247458119f22ce2d89e3dd06c561a5e1213e19809e91a59b50fd116afb",
+      "96ba6add74d42b5cd6db379dcec536c5c01f3b3c35fd9c81cee67290c3dbf41c",
+      "18f02d3a822de9cceefa6de6d2f4e0e00cb0e2a78b23af3fab79dd935b6a2b52",
+      "2c3e13de5c0795f69423a79a2ba1c78eb52ece3225d0355515965e298c5bc73f",
+      "ca8405c7d6256137918e4d3d075ecdbd3abde8cd33fbbf6b5c0a953d52782413",
+      "6bf2c694660cf2a8dc2a0f475e8e5154879f98300c3a9d13ea4d59cdeedc16b5"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Road largely hidden by tree; approve only visible right-hand road strip in sampled daytime frames. Not comparable to a full-width road view.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "332-sampled-road-v1",
+    "camera_id": "332",
+    "camera_view_id": "332-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "b8f73bed89c753e0b84d7cbb8c7eed6d9abe0e61616c6359e685d08548fd7d95",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.5,
+        "y": 0.23
+      },
+      {
+        "x": 1,
+        "y": 0.23
+      },
+      {
+        "x": 1,
+        "y": 0.92
+      },
+      {
+        "x": 0.28,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "b8f73bed89c753e0b84d7cbb8c7eed6d9abe0e61616c6359e685d08548fd7d95",
+      "a1dbcf4c52040e0d4f0c9bb2478632bc554d0c6a49a80192a9bcd564a63b3b55",
+      "bc02826f7a1efb9f131a7b8bb2ee89530e42932037361adf0fbea9fbf37b1aa9",
+      "71672cab56df84f8845bd685083f9799e4a27b5fb06e84892b7f27f90769fe38",
+      "871e0c377c476601300d6a30b38400dce37d40fa9872658d32400e551ebb5afe",
+      "51748f567d901c49348ec6631c7783e243a6bc6585f4548824222bf35e05a7a8",
+      "d6970ae2b4e8b15ceacc2e73df3016da65cab6cdad44862092b51887959c30df",
+      "1f9d9399e4ee6da137ca77700a9e9245d7b650d1bdb5b8f901a3a92ab955723d",
+      "fca5e14a0ef70ba6eef3384db18715be8e226aef7960f4c10f15120211156bc5",
+      "dcd8ba80052196f41df29e90dc10f4393e961b41103e443482bff5ea4ae386b7",
+      "feeef7a0ec2809ca9215f695b9d1e63e7ff95ba61af7d8fea65d44ca6311991d",
+      "6bf0fbf8b8a50f6b4fba3b31327b4a9bce3f9c49799ee4564cc55e17f63a8548"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable low-angle intersection view; central/right roadway only, sidewalk corner excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "363-sampled-road-v1",
+    "camera_id": "363",
+    "camera_view_id": "363-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "44ba2655f10227d93336ddf7adeb13a6513f402fab1917d2dac459c3e642fb5d",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.43,
+        "y": 0.1
+      },
+      {
+        "x": 0.99,
+        "y": 0.1
+      },
+      {
+        "x": 0.99,
+        "y": 0.8
+      },
+      {
+        "x": 0.6,
+        "y": 0.64
+      },
+      {
+        "x": 0.35,
+        "y": 0.38
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "44ba2655f10227d93336ddf7adeb13a6513f402fab1917d2dac459c3e642fb5d",
+      "fe8c64a69dbb25bb2bb9f45ba20872985f31e7b93f8c859f6b7b0a886988ba83",
+      "768f71bc7200df2b406745fbbb17d1fd5c6535218f630f09e0ca85fdb39ee6dd",
+      "4f1db13ff97477a0e4f6b7365243442452ddf7280ebd70262e5a94a516465eeb",
+      "e1bcad89f93a7316b8daa10a64358057c645d80e6757820880a0d1d24a769fb1",
+      "434f6e8b13c797225fc4051c59b64490ec314c14ed100615121da3af8e4b7da9",
+      "7d8073d777d37d4c8a413aea66c6ef7a68dda5748c1d05735590085c2c9c2e07",
+      "a8e439cd22959e84df2b9212cc653c8f4c4d4cf88edbcc2dd0d0835b7e619b82",
+      "8bc9a6902fe5fe89eb95d009966cff547d03c524f2401199b1398e5227aa1fba",
+      "96e48cad49ae5917ab9af9989d97cccc747692e2248271403178813d5b9ae812",
+      "5bbbe61f8049a51b7a56795ffbef3dfd9e77b6d152bb42d8324c00dbad037b9c",
+      "35aea09c54357fcda8edeb8520c2ebe7e51430ed47435704d22b1bc2f19e1dfd"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction corner; far/right roadway selected, pedestrian island and near sidewalk excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "371-sampled-road-v1",
+    "camera_id": "371",
+    "camera_view_id": "371-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "94a056950a99d1049dd8389f30b413ee135e9fca96709c97d1f59c1704f35b06",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.08,
+        "y": 0.15
+      },
+      {
+        "x": 0.99,
+        "y": 0.15
+      },
+      {
+        "x": 0.99,
+        "y": 0.92
+      },
+      {
+        "x": 0.02,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "94a056950a99d1049dd8389f30b413ee135e9fca96709c97d1f59c1704f35b06",
+      "dfd3d9910258342eb0d8bdccdb43b49160ef8e86ed1343f880932eded22cbc99",
+      "f9a9854a335cc100394172f6010ee05b85aa3cafe83704682fb899ea09356397",
+      "2ff93840ffbbfdf43b5c4aa61bc5254c1e9c9ba57de5df82cf6cc6ade81ba61a",
+      "3947e16dcc904834254872d7116a55047b673cf91e015aa26624ca7f3670473e",
+      "159e2680a9c269f422101249fd0472f1469d29482d6d6c4a8c84e692b277720f",
+      "2af6071d5c180ba86c97bb4461dba0bad4f5dcefa80eb46553e7d1bcdc635349",
+      "4b76d5576a10809a56c0a5b670847caafdd7557162544da54dc28671d87f6e57",
+      "9b3c713890ad583e542a400758b1222dbd0a3cfe2afaf82514f4767e24e7ef89",
+      "dc216e58061830ac1a44bd640f195941c95d9cd8f666535563ceb05562281039",
+      "c6c6534398bf3382da13f791b3f1d4d2f416f0feb89a3e00528f5fdf73f970a4"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable open intersection foreground. Final rain/headlight-glare frame excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "411-sampled-road-v1",
+    "camera_id": "411",
+    "camera_view_id": "411-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "a54bb970f2416ff133b1b63991747da038435b126a4a34e2eb846e8ab9f41f0c",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.04,
+        "y": 0.34
+      },
+      {
+        "x": 0.94,
+        "y": 0.34
+      },
+      {
+        "x": 0.94,
+        "y": 0.84
+      },
+      {
+        "x": 0.03,
+        "y": 0.84
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "a54bb970f2416ff133b1b63991747da038435b126a4a34e2eb846e8ab9f41f0c",
+      "be87d673de57e5b1c2509102ec5fa59d9cb6d56fcfc1bb8b87a957080b537bb6",
+      "4a3c86121ea89133fd5640e9e3c6846ff973f742cf779348924075501e99d75a",
+      "2a72939cdfb4c0cbebb8cb49038a773fefe728563690845306c592f17c9e5c87",
+      "5af0a1176b1fb72b7a3306b282bdd89e0e53b735a81959e538d946a15ab0fa52",
+      "3dd1e92d9e55ec1f777aa46742b1426fa714f0d7930f80cee86de155309b4535",
+      "e6c800530536e5313ea0609968a4d82878fecc51152cec2a58d5133dee3329e0",
+      "789a2b5cf1c61338709563ee7d88cac89877bb5ef8fbebd3c12633bdc0ad9db5",
+      "6585c0b24cf2538f4b78f342157d7c2ce4d55382ef71449fc1a0e7e24693bed3",
+      "3634eda8e3676225ecf11055f8dcf9538324f2a3fcb9d2257a32874055661293",
+      "7d23dbcf87f2ad09d933e088b7c7940cee13d7778187632635a21a2a9184ad1d",
+      "5c89e440c5e1b88a7b75987969a9cd3838b4ec3a24aee5a8531d99eca065544e"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable street corner; central road band only, building and near parked-car fragments outside band excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "412-sampled-road-v1",
+    "camera_id": "412",
+    "camera_view_id": "412-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "0e7ec5f8887ae95f585254b0ceedec8dfb599b5d3b4d87683100b72c83d80418",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.44,
+        "y": 0.1
+      },
+      {
+        "x": 0.75,
+        "y": 0.1
+      },
+      {
+        "x": 1,
+        "y": 0.89
+      },
+      {
+        "x": 0.55,
+        "y": 0.89
+      },
+      {
+        "x": 0.49,
+        "y": 0.43
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "0e7ec5f8887ae95f585254b0ceedec8dfb599b5d3b4d87683100b72c83d80418",
+      "fcc5d881582a8da0bdebe01818467fb64aaaeb104f6981f04bd014e656ff9c3d",
+      "a7bc218fa7ff98c5dba7b6653fd75263e6176282b1956b50e150de3f04ca83a9",
+      "ef509c8e5533a09b00b116418b8d1a7be28b883881fc16926c53d44bf28c40dc",
+      "db8d8ae016d281da257e34685c399ef89c927d98bdc8bb2b805356d1fb0d4831",
+      "8eaa971d600a5d9d22845758c0f4095ccb78312ddd9b9fd1e89b1cd2f205f18f",
+      "af807be7f5df8a9479c074b379d0e1318930d4b27197d967123798e9bae8304a",
+      "10750fbe5c4d82590b13d240fc5dd687361be20df6d8c350a18e18196785f5ea",
+      "e4acb08aea8a490e42e1159308a3ffae38e62cb5524a82de5ea47f1979844da9",
+      "2a83a9e89b49fd83378a248c2c5f549c5bec9ad5ec882055cf404e40f9818568",
+      "7faa756d1a9e31f32de6a9c9a094061b0d3b87a7e9af6722ab7357f60d2bd4a6"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable roadside view; only moving-lane road area, excluding curb parking and sidewalk. Final flare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "413-sampled-road-v1",
+    "camera_id": "413",
+    "camera_view_id": "413-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "59dd01b1e44847ac81cf0fcabc645a2dab64634a8d8d1dc8f4ee267180c5949e",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.48,
+        "y": 0.32
+      },
+      {
+        "x": 0.99,
+        "y": 0.32
+      },
+      {
+        "x": 0.99,
+        "y": 0.9
+      },
+      {
+        "x": 0.03,
+        "y": 0.9
+      },
+      {
+        "x": 0.04,
+        "y": 0.58
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "59dd01b1e44847ac81cf0fcabc645a2dab64634a8d8d1dc8f4ee267180c5949e",
+      "b7b5f7266cbd397b11a886e9a6911cde14d45d327878f81ebf99905c35aa5207",
+      "ca4b8f37c13fda87ab4f2a7fa53144fbb873ea475ce5560c77cf2b7b4edd8dd4",
+      "4072b3aee190928e2ebef99c3a6863698dffd3dc34fceebf5575bfdb991ad87e",
+      "838e8188b53fe181f8196e64b7e88aa65847f0566cb57991507f2db944cf1599",
+      "94077e4f0631a8df0d65fe85516bf1411f0d18a9e608652522490ee19ff76ec9",
+      "d87a43f4c2b0a985a727814be81dce52e6d692b01e6faa8364bcd4414c8512e3",
+      "718c5865c015ae485aeaf60fc2ed251975907b905d0da41143ef4006e246d2ae",
+      "10a35466d773444b586a339367feb7393c4616777b5162a749e179748cbbdee4",
+      "85a30c9b1492924f5ae59eee05fb188bc4e10729f9992cc4ea67575525eaeb8a"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction corner; central roadway selected, signal halo-heavy night frames excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "414-sampled-road-v1",
+    "camera_id": "414",
+    "camera_view_id": "414-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "aabfe1bba826d22412f8d3889d20187f30bdcf4bf954c102bd706eedd1bbb31f",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.22,
+        "y": 0.45
+      },
+      {
+        "x": 0.95,
+        "y": 0.45
+      },
+      {
+        "x": 0.99,
+        "y": 0.93
+      },
+      {
+        "x": 0.38,
+        "y": 0.93
+      },
+      {
+        "x": 0.22,
+        "y": 0.6
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "aabfe1bba826d22412f8d3889d20187f30bdcf4bf954c102bd706eedd1bbb31f",
+      "dc4daa55497d31fd1061c4836f9587012303fc94d6cc44cacb02e72e92cae44e",
+      "e9ab50f5b8b5b510fc06b1938f9809086803fced3627c9f42a3d6689817ff170",
+      "3edb80fcfc15c75e26e6f9aca7339649cff29c101fcac0db55e5dc07d9ff0fd3",
+      "ba1ac0ec30417e595212831cde4da19fc189a32dccac7667ebbee6f03af2dccc",
+      "2e08cd8d2ac3c321512aa6c6414bb9350d0f64adcef228dc113b6990996f6f4a",
+      "aa43b8cbe6cfd2a1fa58f4ece517ea2441643c17b3a843f4f16910ad799b6978",
+      "b0f4a605ebe5ec8c203568a328c574f152af44a4c1727e0c98597028938e1e49",
+      "a5fe05e8a12476f39a96d97fe697eb204fd7e49115dbf33ffa4a209010e6c910",
+      "110a8f9bd9e6bff104a1013630cd0324520026dd29712fa1213419285270680a",
+      "6451e921ec2ce5b3011b79c39b5333062e6ca0e17621d7e0960877eabc303065",
+      "0e185a098041b9150cc13333bdcb2c641ddc830c8d02dc7bc00e6abd43063c44"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable road below bridge; bridge structure and left footpath excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "500-sampled-road-v1",
+    "camera_id": "500",
+    "camera_view_id": "500-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "ae2a6cd3751bf0a1c366ca9adea44f961e39cc61a8a46cd0f4d6f152b37fb76c",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.1,
+        "y": 0.23
+      },
+      {
+        "x": 0.9,
+        "y": 0.23
+      },
+      {
+        "x": 1,
+        "y": 0.88
+      },
+      {
+        "x": 0.02,
+        "y": 0.88
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "ae2a6cd3751bf0a1c366ca9adea44f961e39cc61a8a46cd0f4d6f152b37fb76c",
+      "e639880345e91e9abc464ef7369064b6966125b5e458e39bf01ce49adff9ed0f",
+      "3090ed38cb54b0e619dba159b13b59e41bd797bd66b271d3896a8fc8179be967",
+      "2b4bc174830a8346443a510340d6ba9ca878cbb55b0798e77e51314247c8048f",
+      "f059384b7d6a218d71e35dcd6bc6d6c5d72087edcf504a5fa568f49c98b57e4f",
+      "10747e35b7c9f9e21f276e558fec257015dbd932305b4a5cc2c0c8b1a021d4b4",
+      "67c1510d3692f7110e9275aa5b6a6285a5ce8b3c8da6ad9e23d6618c508526d7",
+      "08c8e3f261bbba15d8277071e4b2eb8174322cda06156a6d2c50e12f2e305b42",
+      "3a14846a1c1ef1ad852b0235a5c13070b33ab374e89bd096bee8317a3d9860af"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction. Sample 11 has severe digital corruption; two poor night samples also excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "529-sampled-road-v1",
+    "camera_id": "529",
+    "camera_view_id": "529-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "d2df588462967f0be072968b043b9aca81564e637abef99ae58455ddf6053397",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.43,
+        "y": 0.17
+      },
+      {
+        "x": 0.69,
+        "y": 0.17
+      },
+      {
+        "x": 0.98,
+        "y": 0.95
+      },
+      {
+        "x": 0.02,
+        "y": 0.95
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "d2df588462967f0be072968b043b9aca81564e637abef99ae58455ddf6053397",
+      "7f03a9c29039ce8636ab112f8dc33d2ef1801f2bcf8d5322e87cafa1a35561a0",
+      "24d362d866a4b777cf84351d564511fc7102fb4adc4f2c9b2e11694c3960d81e",
+      "8321e05962ab686b36c2372cd80e5678b4773ace509e8ed8dc797336897b374e",
+      "fcdaa898a6c5e11a45da31ad3cc50173da52b1f1a16fcd1c22370d7ffe973e71",
+      "c42b2da40bd3bfe1e6f7d9fbd43f85ed47cc62011b37ca09fdbfce7ced5bd04f",
+      "95ce3a15091f36fe1558bfca5d2126a53c7172d228d4562b6f3be4a4fb2b486e",
+      "a7f2e8ca7c4453668067bfd488b0946370775dd4faddae8d73187ed94b07c45a",
+      "b8721068419e3fa2221c7ef47e4c31bde4ba3a64936776f3dfa6d9414b9b2735",
+      "9595a02cbde69fc51c3f86eed783ad7d7b80d7a4fa36ba03aa1673b225a249c4",
+      "a723abc595834a547ae86f9eb6bbeb31a235f0ce07915715adc89a79be170632",
+      "d1ffacadc5da81c6ee6fca006d7465ff57494135234ca1832f1d8e3427d7b3cd"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable divided flyover view. Camera-name/location consistency needs separate metadata review; geometry approval does not verify geolocation.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "542-sampled-road-v1",
+    "camera_id": "542",
+    "camera_view_id": "542-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "fe5079bb8d7f09dc8ab68468cc860c5ecab978d67ed986cc2116e4f614c272ae",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.31,
+        "y": 0.06
+      },
+      {
+        "x": 0.67,
+        "y": 0.06
+      },
+      {
+        "x": 0.98,
+        "y": 0.91
+      },
+      {
+        "x": 0.02,
+        "y": 0.91
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "fe5079bb8d7f09dc8ab68468cc860c5ecab978d67ed986cc2116e4f614c272ae",
+      "a6b3b867dbb7edb3e352f37b193c755eddd037a021273ba171a6a3e149f54e13",
+      "00bd1cc08fa755526cf12bcfe601612eadab29900476779770497e262eee480b",
+      "b2e9448a6c91f8391fbf011783c02614c18b16718ad7f8218189abd7cbe7130b",
+      "e1c2d18608fd3d1efcf52e5931ed4d87b7e4498bf0f04f34f78fa4e683a333bc",
+      "5ad37efb1d2f1eaa703c04d337ce77aa6f936ea7e4906078ea1052146e706aa7",
+      "8330ce90c0cbd449b034fbeb0493a1cd11350e8ae3f9c104fd06746c6076779b",
+      "7def45a46b44c16161b211fc94140e16807dd1fb598437f2adce43995a94cdc0",
+      "397316cfb119cb907d4c890a322bdf7da6f147c21b5a101e487d6321a88ebcf7",
+      "5b5af416c04a0301e4de87acb5b65d608a6b3aa5f5dafdd30e86fadcfde5c717",
+      "32ebb6593e8be42aafbc251971272a3248f334cdd202dcf242ebbe3c41c8e207",
+      "22ccc3d7ceba69a36dfff2a03d8bfd1df682f623c4aa2598aa0979111952d334"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable divided-road junction; building/sidewalk edges and timestamp bands excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "546-sampled-road-v1",
+    "camera_id": "546",
+    "camera_view_id": "546-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e8846d05ad92ba18b029ad63c82617325645e705084de72225f7f369efcd9acf",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.25,
+        "y": 0.4
+      },
+      {
+        "x": 0.99,
+        "y": 0.4
+      },
+      {
+        "x": 0.99,
+        "y": 0.92
+      },
+      {
+        "x": 0.15,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e8846d05ad92ba18b029ad63c82617325645e705084de72225f7f369efcd9acf",
+      "6587c5f4a8c52d1711677d9d9ea81735d772871160bd183bf3823f9008917680",
+      "98987cc120d26e68f7f254792535a42cb5e3955107789719f74999d3ab264b13",
+      "a0a00ddb8a6636d4ee6bef35ce5444e354020b877370ee728bc2984a575162c8",
+      "395a1f97023b4301086bbb99230d723753db7ff787d3bdb9a6174779397fc2a6",
+      "9afdd247600071dbb58d9b49dcc2031074ceb7178fc3a33056bf78ae015f2c00",
+      "53ea8651212f4d335d13d17d27dcc4ac61bc0a67ffe7eb4323f1b5fffc88c7a0",
+      "8a95e68131167db1973fe66698953878d5e318dca108e865d02851d2fa43a0ee",
+      "a169362e2c215539b5f273d54b2046a85aa2f80c446eb0778b70b984c521f840",
+      "2092fdb5f7b8fead2f43db3da01f061d6df12d26e9d17530fd2fad18292761da",
+      "530c45f1c2cc6615bf864b2df1f15c0bcb1e9e20a1a2ca87924cf83b4e09755b",
+      "d7c23d457e18e5a950aef454d25efe05757a1d8779fedf9056232368aeed4f2f"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction; left foreground pole, sky and footpath excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "556-sampled-road-v1",
+    "camera_id": "556",
+    "camera_view_id": "556-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e4c586ebede4ba8a714245ef4def7e93682fd5b82c7d27aae78e4c3e26832b03",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.35,
+        "y": 0.18
+      },
+      {
+        "x": 0.99,
+        "y": 0.18
+      },
+      {
+        "x": 0.99,
+        "y": 0.93
+      },
+      {
+        "x": 0.03,
+        "y": 0.93
+      },
+      {
+        "x": 0.03,
+        "y": 0.6
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e4c586ebede4ba8a714245ef4def7e93682fd5b82c7d27aae78e4c3e26832b03",
+      "280c7590c523f75f4c3b0517247223a2b5e72821b590d8455bcb941951eee76b",
+      "68a9101afbde93cff4609113f90111bfe8c4bdedda7c1c9281f718a174d0e968",
+      "c606b1be9b878289851915524b8944adb9bb250452c2110a49dda14271e02aa7",
+      "b85ee7792b2c40e84efebcf5b0df5dc6b1cde6534dea1bcd1f60915230aa4de2",
+      "31f56a640f07fc162a2f8edda2a3f015f20f8d8fa6c9a2ac9af51dfaef2cd673",
+      "ec3f3ea2146b3ec79048bc1da56e9356470d10ac6339e18f1ecbf84493726742",
+      "47d930161e7a18fd1487a3c534b0cbf447fede9ebce184c4af3e72dc7fd92737",
+      "b66eea8e9b9d1cd8ae0b562498b34f114ff8d59f3bf691e8438af2ebc5888cdc",
+      "1d2a201a427f77d79de0043f11d612b1a4676e0d7c8bb9682e79ae36cdbbf109",
+      "10c15f796b7fecd570a08e5c942762c501ec72fe7dc0514b46134083d650781f",
+      "5afe25c92f3e0841e1e262b33cdc93f3ce95a252a4f726d6c073803e774ff97d"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable close junction view. Overlay month says May while acquisitions are August; exposure-clock mismatch must remain a temporal caveat.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "569-sampled-road-v1",
+    "camera_id": "569",
+    "camera_view_id": "569-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "be674eba120a160d1b00d3e0c87be9d467d6c6dd900304b7e1df35975e6f58df",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.53,
+        "y": 0.27
+      },
+      {
+        "x": 0.99,
+        "y": 0.27
+      },
+      {
+        "x": 0.99,
+        "y": 0.94
+      },
+      {
+        "x": 0.66,
+        "y": 0.94
+      },
+      {
+        "x": 0.52,
+        "y": 0.58
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "be674eba120a160d1b00d3e0c87be9d467d6c6dd900304b7e1df35975e6f58df",
+      "f1b4e9543320a7573d1878d56afaaae6a0cf99d6e2060a03bcde7251ca730df2",
+      "1154bf975c2f167a96196370abce58e2824c32b1df16d1a831558b841508e475",
+      "6e4913bc15ad16890693290b5f66ec5d167863fd31c809bee109494ec1cabcb4",
+      "22afc287b5f971ca978e1846761e789ecece0dc252db21bec7a0f464e229ca5c",
+      "f6adc1916b5e53d7a09f38c7933c8d0c7d977902a7296a4e3e0946f991605c0a",
+      "357241ef4d0cdd5bfb7d22955bfbcd80501f077fa0bedf2c3cef4146e3f9f80b",
+      "d6ee2f9b002ffba1e65b4dccd517e00dd25bf7037bf4c5ca72d200cc94818c57",
+      "1c8b0ec9581433e9ac2c8273f216808f80b6f72b4da8e023d4cbb2014ced28a6",
+      "19e934c9f5487bfc6071221e3380faf26685d648c2f25b151aa7c4e9c7d6d5e9",
+      "fdf0fd57f6fb92f7cda7b6947af4a55507832590c2a822a9a7d0d1319c90232c"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction but large foreground road sign occludes left/center. Count only visible right-road strip; final severe glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "572-sampled-road-v1",
+    "camera_id": "572",
+    "camera_view_id": "572-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "88fe27792c97caf7d5f0fe0be2c265afe592a7202ce9d8a28432307e4e9fdeb3",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.43,
+        "y": 0.05
+      },
+      {
+        "x": 0.6,
+        "y": 0.05
+      },
+      {
+        "x": 0.98,
+        "y": 0.94
+      },
+      {
+        "x": 0.02,
+        "y": 0.94
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "88fe27792c97caf7d5f0fe0be2c265afe592a7202ce9d8a28432307e4e9fdeb3",
+      "a8e09ab352b2ff377ced733ab531b765908fb01aa27d59f707fb2f0cd2ea4627",
+      "8aaa234e57f111eb762167b62e0aea8e7328e79c10c6ddc0fa181ad116288c94",
+      "94c07034a041b8d3a36122d2cf72da1ad583807de8e8963aa2a34d3961681114",
+      "a3babb89497bcbcc53732301c1dc201dcb3c310cf1a2116f449df29486b0e86a",
+      "fcdc2c489af0871cdf3c479e6580d330b386927bf965e5b5621a1571218f4475",
+      "e0c0f68dd6d604df64b76eb37c65d43265cd6408050d6fcef005cab480f74757",
+      "ff0ddbfbd3de68f16bd390f5f55c49201e1c3b0e803ceec565fd906016159770",
+      "8684546c89f15194c823d59ca45950eb81984d370fa0ca33042e8ff72b671801",
+      "eb9e2b0e4706e137a6832448b170a54754f5b1db75f730d35f74995b6f7e3726",
+      "79d9976032cd6786f3625f29e27123c479854af0008dcb272fe4eae68464d431",
+      "ec41db3eabeec3a7757fe9f9b21615f94ecddb821cd4b48e7b58fe53111b4b54"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable divided bridge view, both carriageways; railings and lower timestamp excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "576-sampled-road-v1",
+    "camera_id": "576",
+    "camera_view_id": "576-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e2b6a369172d790599289ed8dcb4023fce0dfc5e40aa617fb2af48959983443f",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.03,
+        "y": 0.02
+      },
+      {
+        "x": 0.37,
+        "y": 0.02
+      },
+      {
+        "x": 0.99,
+        "y": 0.61
+      },
+      {
+        "x": 0.99,
+        "y": 0.92
+      },
+      {
+        "x": 0.39,
+        "y": 0.92
+      },
+      {
+        "x": 0.1,
+        "y": 0.42
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e2b6a369172d790599289ed8dcb4023fce0dfc5e40aa617fb2af48959983443f",
+      "36e2034faee618d7a5c6bbeb3271222fca197c21ad9abea067c8cb224f00c648",
+      "f0ee80a3a42bd77533ae0d74498f163501b5393c7d3896858992fd89cd2475d4",
+      "0743022469c726909aab392c9ca55ac8300a418befc30e786df82879ddda2d95",
+      "73b7ebb1c5c20c90a70aaaabd0864482cdfbc6ef2a25eb313e58180a1a166d95",
+      "be7fb99c5441c49625844cbb22e0b92b5e6534ce730adcbbe47419be02dfd7e6",
+      "d087bd6061dc3d99c3170f47b312c5a5e5ba14aae31a4f3b6e39a47e9a43c8c3",
+      "bdae54f55003f6cc4307373cb7a80530a7bd0db686205e6b3b624eea45e99848",
+      "3648e5450368724a030f64746a7159b8041bbeb34d609a19ebb5fb759ac5a7e7",
+      "31207ffa271e825440edd161b42964ef227bcae02b592b19451c5c9968927572",
+      "e3eb8bd4b5e2a7d06ac46dbf6b0eee08748f35294ceed958ca2cf1328cc68790"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable diagonal street view, curb parking/building edges excluded; final night flare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "595-sampled-road-v1",
+    "camera_id": "595",
+    "camera_view_id": "595-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "dd29971614403034df5de8f78cdb23eee5d700f069b30c0b14601e0234b174b7",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.1,
+        "y": 0.3
+      },
+      {
+        "x": 0.9,
+        "y": 0.3
+      },
+      {
+        "x": 0.98,
+        "y": 0.87
+      },
+      {
+        "x": 0.02,
+        "y": 0.87
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "dd29971614403034df5de8f78cdb23eee5d700f069b30c0b14601e0234b174b7",
+      "f8caab3db22dc54d702449bc3258167bc103ad5037a798bbe996e6bebebd8d21",
+      "d76d5328fa6beeeffba6208a75c9d2caa3b6a5d2eeb86f51c229096e38d2ade8",
+      "84ec657bc7a73e037b44c412f1bb6dafa633e24aaf558b852fcb865cd4488b13",
+      "9f296f9d38cbf68276e37d4bb132efdfb0eddc4541e9d0c88005db247076654d",
+      "8128627197f514a9779a14c0d2a7033e149137db638c85ee44053704c30523c7",
+      "328964e71fdf23586564d5d061d5ad2459e814c31e3c7b6efa2e5d97efa0ada4",
+      "972edb5a02bb4251f2e040a7ea6b252efa8695094c403b7bcff9921725bb365a",
+      "eec3104810aa30421ffbbf0ef33c186176ef5d2bfc2fcbb8f6db0b5903d28d49",
+      "ca3d1e0d283d857e25c44d5d461f832544844d1bfd9eb9477b963671f7d1968c",
+      "ecfbe4243d2de5ae6995a21a6bc65a02bcb2cf09bd761510ea665e62f9614d8b",
+      "3c9c5dd9ba2488793fcbb62619b98f5ed24a6d64014040e74a2461183ae274ac"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable wide-angle junction; road interior only. Perspective distortion prevents physical density comparison.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "599-sampled-road-v1",
+    "camera_id": "599",
+    "camera_view_id": "599-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "89f83d18174a3ab3ebd45e320d86e1f06f7c24770eb9d62789e477b8f811ee20",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.1,
+        "y": 0.15
+      },
+      {
+        "x": 0.85,
+        "y": 0.15
+      },
+      {
+        "x": 0.99,
+        "y": 0.9
+      },
+      {
+        "x": 0.02,
+        "y": 0.9
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "89f83d18174a3ab3ebd45e320d86e1f06f7c24770eb9d62789e477b8f811ee20",
+      "fb2e9ac1de6416ca0511fb57efe09d0ed662da86bf44efd2c831f74aee2e9dad",
+      "61cc64e104074b6f90f8f4bfd51cb02f7ea9a5d58f4b01343b03e30b196ffc90",
+      "12fb22feed27cb0a3052db2025b40680a87eddcacb477cecf65ed178c6579283",
+      "6dc2cffd1adbe2bcdab1292efdf39c74622138571910fe56b3efc5b322504878",
+      "bf65e7fb169a0846aad7450d43048534031846ec64899645adacc0302007b9a2",
+      "eb09077a5947aaa826c5b41acc7953d7f2d9515711fea0b260609b9ad735f0f3",
+      "a7249713ff21c3633f8ddcb449efa565e7d3c161a2ea12c2dcc6e7a853dc06c3",
+      "25e8c6baf2139f4195175e602fa0a15ed1e0811dfe81cfe603d1eb4bb48567a1",
+      "a9adc688d78048e439c62f1fb00ddc5fce60c0e7b5e52044b55f841b317aee4c",
+      "d43325fc1c229af91fc50f8be644cf800c708d211d7824a3fd436937938313f4"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable elevated junction. Final sample has strong digital corruption and is excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "603-sampled-road-v1",
+    "camera_id": "603",
+    "camera_view_id": "603-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "64e6eb72d0a13b7a626b0e5ac8329ccfc00d54d819aff55c946f5d3f0de5c769",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.05,
+        "y": 0.42
+      },
+      {
+        "x": 0.99,
+        "y": 0.42
+      },
+      {
+        "x": 0.99,
+        "y": 0.9
+      },
+      {
+        "x": 0.05,
+        "y": 0.9
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "64e6eb72d0a13b7a626b0e5ac8329ccfc00d54d819aff55c946f5d3f0de5c769",
+      "a1069580fb856648d514b6486eacb2e772df1716142998be013e01ffb11f3ca0",
+      "0a4efb512aa23a78190baeab8267499589199bb90d0de17f85971e46ad551d82",
+      "07f69a4d0061855ee5a793fdefcfdd819c85daeeee3eb6ad384f3ee5dfc42031",
+      "b9ae742294949d466dfbf9362e06efe410444178d4084b3d81005a37ee17cd41",
+      "d55c855d3dac19c5721ca1c705a3b129af959f1983b11d5bd2401dbcc030a3be",
+      "2b108790af91fbd733bdbf061042267c1eea777f5866f4fcf329e39521bb4675",
+      "2ee15c379e6b0884e74bf5d83c2524fdbb6c2048bc4657206ef442daa09ee5f0",
+      "1ecbb85c33b775ad22ba1da7916b27307b073a2f559afa6305f1fb059eb46920",
+      "220295660f350f66b52eb1de97b1c53c0d2ed88853f01b189365c29a2ff4ff81",
+      "42ffa584c9a0a02eb77361d58239acb66878e25223635868a70e43142d58ab53",
+      "41f99b03a3a64535d6078a30aacc30d3ef91b61cf6780d02004e2c44b49b89ad"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable close junction/crosswalk view; roadway band only, far sidewalk/entrances excluded. Motorcycle occlusion remains a detector limitation.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "604-sampled-road-v1",
+    "camera_id": "604",
+    "camera_view_id": "604-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "435c2e1a3dc33a0088b32329b87852f8f326211424fee3c56719aadc428d026d",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.03,
+        "y": 0.52
+      },
+      {
+        "x": 0.97,
+        "y": 0.52
+      },
+      {
+        "x": 0.97,
+        "y": 0.91
+      },
+      {
+        "x": 0.05,
+        "y": 0.91
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "435c2e1a3dc33a0088b32329b87852f8f326211424fee3c56719aadc428d026d",
+      "a7dd746c6d5afd8165ebb066d14b48497e27649661a15e2cac82be8b5c90c3cd",
+      "898fec6103dd97597d706e2050badef7871bb326dbd49bcd2b64530bda71bf9a",
+      "e003f7f9313b2db2297e12c7f24c0ae09d8a940ff51f5179e01afb514c0cd51f",
+      "a3fa0f6c8d2288dcdedf30e3280dff49e9055c8f04ef3da90cb3df66e94cd6e3",
+      "8c251fc36a35a9e27c46d8c27a0b6a64cc39a037bfd1e1cfe21fb3b98e40c382",
+      "3962ff0628cae3afebbb3752655d0883a47fb4cdefb87e6e9b829dede690997e",
+      "8ab5a5790f728fc15ed793d46e5d522fc9016f63db020b2a844b90c4f8516cc5",
+      "9b7091a36113d94110baca38b0532d124b1b50c2017565f803248f033f8bab3c",
+      "d65784a9b58a2dfddc2d3cee945f8938c80716b0714ba60ff3c9e591c3bf6f1e",
+      "6670c24660d7f3116c22c1d96ac113935165c67c485b280b2d51dfe7606c87bd",
+      "98ca21e5a507ba51279e0b60607e9a06e8b2b932ded2b1cea1e37a17e1c6f09d"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction under elevated structure; visible foreground roadway only, pillar/sign occlusion excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "619-sampled-road-v1",
+    "camera_id": "619",
+    "camera_view_id": "619-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "23c40cc4943121a396b9d313daa634dc5c6307713207890509ffee17678594b7",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.37
+      },
+      {
+        "x": 0.99,
+        "y": 0.37
+      },
+      {
+        "x": 0.99,
+        "y": 0.94
+      },
+      {
+        "x": 0.1,
+        "y": 0.94
+      },
+      {
+        "x": 0.16,
+        "y": 0.65
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "23c40cc4943121a396b9d313daa634dc5c6307713207890509ffee17678594b7",
+      "f3cb8998d40c435d9b2dba145dacb8f7fc47ec26589f9b5c5e1f71e166d87e95",
+      "f0327dde3ccd94246a7db4eb8a009e7c2671d3b8709f49209cea204028a3d1b7",
+      "ae750325a2049403154777951868caaa2814add88317f8795238251c439a1662",
+      "1bda4354470c9c78faec702ac9804eefe3920913e796ff1b533aa1c9857d3d49",
+      "716f548e052ee5c0fe687418422d51299c7bddecd63c8bce50c87606f73115d5",
+      "704a4f7b3ac328c96f09a0832edf27a3e2c41e083a0df65a1850d70f3de044bb",
+      "355c2cd8fc2508b2afee12fbe236d08e4d011dc59e6c7fbe80601b45591321b1",
+      "67a4a66960e662299ab53a9718dba3b995e531c84a927711446d29c636cc4f1d",
+      "4becd7c9cad143d3b6ea7966d34bbd0bb921951c2e66448f2419b39a5ccfe7ef",
+      "bae3d6b0be603cbf1ffb359e82a2f0446bc7a987ae5c649ee46c7769b2e89041",
+      "b2b5fb58acdc0eaf68f13358594445e0c579b559178c0c59817f65374d0c7905"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable flyover-corner junction; foreground roadway excludes left island, sign and far structure.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "630-sampled-road-v1",
+    "camera_id": "630",
+    "camera_view_id": "630-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "72842b355679d0d46167a7a2e8743b71d64e1861c47c61b5691df6ad621d917f",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.09
+      },
+      {
+        "x": 0.75,
+        "y": 0.09
+      },
+      {
+        "x": 0.82,
+        "y": 0.92
+      },
+      {
+        "x": 0,
+        "y": 0.92
+      },
+      {
+        "x": 0.15,
+        "y": 0.5
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "72842b355679d0d46167a7a2e8743b71d64e1861c47c61b5691df6ad621d917f",
+      "b4900ad36a454a02356c24fbe4eb623bff1aa30b705cab6214d553c8eb15b2d4",
+      "850a41cdac6b49bb3389560eabe9c9f6832678fb8a1f0607cdf18c2ddcbf3d44",
+      "d7464075705643b7a8ab0c741d79c19babd3e086680cd1264526decf498f7466",
+      "f80ee319378e933865a7ec5bc42c75c50581a5535643ed060f30f58a3362f19b",
+      "07df12091a24ee8b7babb55481b2d8acf04733400ca72eea5f07593aabd8b7cf",
+      "f67d4b3205217bf98700e3ceacf9d45c55688526b8964459f72f65941478f05c",
+      "86830ccf1a52267f23d925c1577523373b2a8d8e717a956be142eb6cc6dc7987",
+      "e53d9209311700400647868e8a7990a66bbb32df68354606c90116f12761fad7"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable approach with haze; sampled daytime geometry only. Severe headlight/glare frames excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "915-sampled-road-v1",
+    "camera_id": "915",
+    "camera_view_id": "915-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "13877c30c3c7560c4189c0e68c1cd1b560f1f5680d53d3698a2b68926d052237",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.17,
+        "y": 0.42
+      },
+      {
+        "x": 0.49,
+        "y": 0.42
+      },
+      {
+        "x": 0.39,
+        "y": 0.65
+      },
+      {
+        "x": 0.56,
+        "y": 0.94
+      },
+      {
+        "x": 0.02,
+        "y": 0.94
+      },
+      {
+        "x": 0.03,
+        "y": 0.62
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "13877c30c3c7560c4189c0e68c1cd1b560f1f5680d53d3698a2b68926d052237",
+      "83e15114bd167993f1a77816aaabf4172bdd852caf64e96337f926a6d79bb1e7",
+      "18299349d2675d645119f1d6e1d7cc271ab23afa8496f2916978c2ba248d45a3",
+      "57048ccc63aba6b5145e63b9b05d5b280554f64f4ae4ae7450e3784ea1881d58",
+      "8a235e515cabe633c2503033eaf65132f959bd6fa9c718057e569b3502eaf5bc",
+      "37252e85e9f5e2c7094380eb174f413b7462e5043bcd22f53763b1b5d419152f",
+      "958c489146917914b724033a786412bda1b9f70c3f6e1c5e690e4ec5bce84844",
+      "fc2de653aa396c76664125e856baf2faaae7645183a434e38cf6cb1414a61790",
+      "979526496785aea627b2aef2a932e86ab41a26244c67d435942cfa6cadc34534",
+      "9be7b517e0130f8811911b20b346c9b3e55542f278258fd2d766e32918c4ef5e",
+      "f85c142f9630f6674da5121371129f1eeb71676fce443e524d57aebf7a60e056"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable roundabout view; left/near circulating roadway only, landscaped island excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "938-sampled-road-v1",
+    "camera_id": "938",
+    "camera_view_id": "938-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "b1f1d786e45f94e7c231ba48aaebeb712a92c80990133208aee5afd75f0912bc",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.05,
+        "y": 0.83
+      },
+      {
+        "x": 0.45,
+        "y": 0.65
+      },
+      {
+        "x": 0.64,
+        "y": 0.65
+      },
+      {
+        "x": 0.81,
+        "y": 0.94
+      },
+      {
+        "x": 0.02,
+        "y": 0.94
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "b1f1d786e45f94e7c231ba48aaebeb712a92c80990133208aee5afd75f0912bc",
+      "4953e76e56830652991d0fda3dfb0b011408dfe122b908815f210c345f46eb4f",
+      "4e1c3716a1a4ee466380af1b5c684b2897abca75dac85ec06cd044ae9d2fb04d",
+      "df7c7096448654ec61111d80fdd2c5822342faea139b6ebe162d817f412c8527",
+      "ae03edcdf8d4fd0c4422693e82849ec2946b34407e919218cf1f218273d3e836",
+      "b60f619117a794470f8130d65d67c60ef3b9b67973642202b4af8a3b1b35deec",
+      "314ba8f7e03e2a33f28f605e292d33274b7a6ae029461c11fad9eb45f0bf0a79",
+      "d65383513d22037b0113ed7bbb15654a232b510b8ab6714e3184ece6a81c32e0",
+      "83fc992e63cbe2a85b8d397bab279a5fa1a44dcb7c47cc57f527c2e53835502b",
+      "934076aa6418396b8a025b8a6b98156d48febf28c86106ceddc66b1fce1e20a3",
+      "f5c4bb08b11a4ade464e3290c63323a34bbf872e69466edf6d26735f9ec124a5",
+      "735733813ada5aa78836c8f91bf0cd62d140d0105a06e5e571786778585b8a33"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Multi-level road view. Count only small visible ground-level foreground region, excluding elevated ramps. Repeated-scene quality gates still apply.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "939-sampled-road-v1",
+    "camera_id": "939",
+    "camera_view_id": "939-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "b4e43a2d36adf7bfa87a9db311cc7c9b389369743a79e3baa6a74385baf027dd",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.54,
+        "y": 0.05
+      },
+      {
+        "x": 0.75,
+        "y": 0.05
+      },
+      {
+        "x": 0.42,
+        "y": 0.91
+      },
+      {
+        "x": 0.03,
+        "y": 0.91
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "b4e43a2d36adf7bfa87a9db311cc7c9b389369743a79e3baa6a74385baf027dd",
+      "dc7a22e16d63d8b4a4df246c5d4e1d25c29c1e0c8edc0fc00831436a11143503",
+      "f1d94d9863729754f4e394fb932156be1afc85fdf30bfbd80a134a105e2cf584",
+      "cd7f488e5a3f042d1080f929865aa0d393de398f103389aa8a1c218e871bdb31",
+      "e63e26372d44ba41600cbe03a36325b9ad4128fe583d21741a88f2dc1513e156",
+      "ca990209593f168b5693b1096cf910ae5346912185711a94d351e2c98b8f0e50",
+      "6a7ebd7c907b9998a1a66b7b97ffc6305702d1ceb302d5779ceadc85f8bdbbbe",
+      "d97c0683e377502dd7a02c62881eed7ed719760a2d9c6152394ef3519c3b6ea5",
+      "927d3bd6d83afa1cb414b76d813f8ce9ae1cda018016adcff55ae8e15bb8879d",
+      "a9c197887f5ed174ff763e57e673e1d27d87d2ee2fb51cf29979a1c6f3a684fa",
+      "2d1ab97fac16d13b7dfc0e51a7079e62ad9ccdd29366d0863f6afea7b996a523",
+      "e031f4f9c5f85550b604f07e01d24a35be7f0aef31f7d44a48b8dfd881d581a6"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable long elevated-road view, road polygon only; adjacent buildings and foreground roofs excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1028-sampled-road-v1",
+    "camera_id": "1028",
+    "camera_view_id": "1028-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "0d573791d660fa56e28ef92758117f3b3bee472c5bc53a280f8a059e91cf48eb",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.26
+      },
+      {
+        "x": 0.66,
+        "y": 0.26
+      },
+      {
+        "x": 0.99,
+        "y": 0.86
+      },
+      {
+        "x": 0.01,
+        "y": 0.86
+      },
+      {
+        "x": 0.12,
+        "y": 0.5
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "0d573791d660fa56e28ef92758117f3b3bee472c5bc53a280f8a059e91cf48eb",
+      "f31c120621abf7b5bd344cb14913a5bff4d88fab5d5bfc4629e4b4ae5f0f709d",
+      "580bfeacb879f2e7db2a7b0991db359d11f612d1f7b735cebcbeb7500188d833",
+      "dfc44e80fac6c3108f735deac097125f882bf748d6489d85676f8990ecf55a11",
+      "4d5ad1dcf8e6f9343080c95ab54612ba69529c800a5b65dbb12681805b350f1e",
+      "f71eac61a2403b753e6fdc1914f37b061d72b21604b403418db8e2d8ef7bd571",
+      "87ed32961752fda3ddbaf345603b112218198799b753689bd7bc647bf606b619",
+      "ddc4490f33b22a0f740bc456b80d366a4076baf36836b5eaf8dea5e7773b0544",
+      "0b4a776b3e4f6541a9e6280b7a3f466fcf3a27daba388ac9e6029354cfd814c4"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction approach; foreground roadway only. Severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1039-sampled-road-v1",
+    "camera_id": "1039",
+    "camera_view_id": "1039-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "23c87983a88dcd5bac8b7550c5bf62ed9f954a3641781c73cf9c6db23b2c72af",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.16
+      },
+      {
+        "x": 0.6,
+        "y": 0.16
+      },
+      {
+        "x": 0.9,
+        "y": 0.92
+      },
+      {
+        "x": 0.05,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "23c87983a88dcd5bac8b7550c5bf62ed9f954a3641781c73cf9c6db23b2c72af",
+      "17d6b53154f2600442fe580b064a22bf17ee5a01979f1ff626e4bfda2b16c811",
+      "88c2b71c621ae25a695978709440e17e5935ffac72cc0e1665a17cb44cf33f63",
+      "7fc3646c0045e9a84bcb8199c3b70d59af0ad3f0cc49b2c54b5a8f92a6a7feee",
+      "6fd4a9a7ece4262327e2b094e529b61d29738c071ec26c2281f3717a509a3791",
+      "37c1ce418e9b5b900e946cecd4eb51fed97f59fddee6b242db5e2595b2a733fe",
+      "798694391009d89815ffc1d50f35d149eb65396762859c438961dd9408b3d58f",
+      "0e6defc75f5e219d567e058dd6dda7730c18c6c735a173765e269205a831c762",
+      "d6262185c49cac266711abc3b9fb4cacaa6fb6399d56081c56c2a966b32ccdb7",
+      "b55376af32ae0a07e78807f4b6401d88e1fd564d9dc77b685bf9279b08798210",
+      "bb3e37905daa6eabef490ac383c5fb8082dbbfd806eab997e00713c0fe714c44"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable wide-angle bridge view; roadway only, footpaths/railings excluded. Final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1063-sampled-road-v1",
+    "camera_id": "1063",
+    "camera_view_id": "1063-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "9f61950fd341db1ab6be7a737cbdca4b74ace072466e1b8eaa2be49561711664",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.43,
+        "y": 0.05
+      },
+      {
+        "x": 0.68,
+        "y": 0.05
+      },
+      {
+        "x": 0.88,
+        "y": 0.93
+      },
+      {
+        "x": 0.03,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "9f61950fd341db1ab6be7a737cbdca4b74ace072466e1b8eaa2be49561711664",
+      "a53a304caec62112c82b3793cfc94941b3b7234b46de7baf31ecf0d786b68468",
+      "53e836bf5f5a0eb09257a75ede518d883b2ea0ac85f01a3e7cca7ed2b57e59c1",
+      "2a67e6f5bac84cf2c98acefb77dccdc1818c2040915484272c6140acc75e7a8b",
+      "ab6ce83000453c7c215843aac2386c7dd29869fd2cb10d1f694b514e32fe27c2",
+      "cbfffc267d1d14e695d7d907a94d023ed750a4a667827e6cf0b308b4f515ba41",
+      "e47e3ae266ec987c5dd94d82fc416501023e9a3894eee3081153f9e6a0bf2d43",
+      "619d1af8ab00b76bdcf7a76048ffafda5790eb011ff2c71276ba6fc8d6120c16",
+      "f18c876e6e918013a915183f86570fe84d2059efa99eb12e21c3247c42b6b50b"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable tree-lined corridor with haze; sampled daytime roadway only, severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1070-sampled-road-v1",
+    "camera_id": "1070",
+    "camera_view_id": "1070-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "e02420e92dc08738766a3e77b27f7e22883266d104d49fea4473d449f970d2ba",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.47,
+        "y": 0.07
+      },
+      {
+        "x": 0.66,
+        "y": 0.07
+      },
+      {
+        "x": 0.96,
+        "y": 0.92
+      },
+      {
+        "x": 0.08,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "e02420e92dc08738766a3e77b27f7e22883266d104d49fea4473d449f970d2ba",
+      "9de9fb79467b86c49118a0ae66ffd57fd49f65750c984ea3eac0df5cc4e990de",
+      "b703663fd9fb832a44baec326f1687d5e329e02683276628526a646aec9e0318",
+      "8aca66810164f2c360f6ab269a42995eef867031e6411d230bd47fbd1c43b24c",
+      "f32fe2dedfab175719d642eca6679cc1f08aac91e38c5cbdd0b932e2e8cb7fe2",
+      "ca343449c09284b9b9e859a3402705eb6efebeb3be5ac4e6623f05c5a9055d49",
+      "2607e64f9fe47cc3159725bb2bba7ebb410fc55a3d5b5c8c17b6b33b0b4b1dd9",
+      "5c88e678cc7dbef4c5cbae19815a776a511837707d2eead7e38a2952dc8df360",
+      "03492a4ae907f248acef00b8e04b7218ecafc9bd8ec518dbdbf80b35d336cee0",
+      "fd88c08819349cb483d61a26a655089777e13dbeac650cd427c16221498e487c"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway beside elevated structure; median/sidewalk excluded, severe glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1071-sampled-road-v1",
+    "camera_id": "1071",
+    "camera_view_id": "1071-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "2fae001dd6baed94bae4b2c770105a62a5e4949eb6f16342a7b5cc9ebf938fba",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.38,
+        "y": 0.1
+      },
+      {
+        "x": 0.55,
+        "y": 0.1
+      },
+      {
+        "x": 0.62,
+        "y": 0.56
+      },
+      {
+        "x": 0.85,
+        "y": 0.93
+      },
+      {
+        "x": 0.08,
+        "y": 0.93
+      },
+      {
+        "x": 0.13,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "2fae001dd6baed94bae4b2c770105a62a5e4949eb6f16342a7b5cc9ebf938fba",
+      "bb5e9b19cbfd075f51ed755ea7585d4d41c28f2bc37bc3f328e96ec93248fe28",
+      "5c701063008767b5de405cededd7e8cd18ff87874fef053e75679851d0b9e34a",
+      "75229e2d3ef83675b69cb194846ff66e5383f9fb8f82a95835a8a730c57bf677",
+      "da182771316f2a99c56e0a1b4560e17e7ccf34bc2b2166163d6ebb022ea4cdb9",
+      "2af162757e3af60bb8d43b0a60a45c84a9b95ccfd57a536e1c6ba71cb4ffe267",
+      "44a0da9490bb8f9206f277d997d7094c7854974905c123c67ebb5181e31d74c2",
+      "e43e0d54ad5b8f3ba60f8edf972feed251536b3feb3a9a9b9be8fc857ddc00d8",
+      "3d4fc7065b4463ff3402f25705090a8826d2da5c61a998e7ead436e1032be909",
+      "adc5bc94495c852fc0a892e3fcacfc525e03f9ee68ede0e0a3dc213875705ebf",
+      "11072cb8c181c1fac40046c7173ca0570bd89a3e9b0c73ac88494a06d02ba8fb",
+      "865f82f4da463730f2fa275017d7bda423bdafcffb6acd01b54e1f3ee931c1ae"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction below elevated pillar; foreground/left approach selected, pillar/island and opposite road excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1076-sampled-road-v1",
+    "camera_id": "1076",
+    "camera_view_id": "1076-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "59606ebcc4337fcba995b45921e59b7964107c0bd411ab27cdf942316ad7be6b",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.44,
+        "y": 0.04
+      },
+      {
+        "x": 0.65,
+        "y": 0.04
+      },
+      {
+        "x": 0.87,
+        "y": 0.93
+      },
+      {
+        "x": 0.02,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "59606ebcc4337fcba995b45921e59b7964107c0bd411ab27cdf942316ad7be6b",
+      "a5d8c2a713789e96c92a0d96e91ada17e6c9ea9d974a4118af4f9fcf150c2b48",
+      "610208287ca036f42eb03901d3830bd6cc29b5205515094d2cdec6cb683890cb",
+      "fc5c6b957d2ad5d43ddb97814a2f2606aa557ac3d421485339a9c93306e30d69",
+      "4b46bd32ca92d32199f0f6b593af0f305b9ae61aab2c49d119b4d0d05b21eafd",
+      "349162475110cf4a93b6ce44853a3f6bb92b890f43950dfb7407400f03804215",
+      "78be4dff61ab6882a665d16ac1ea77d99bbb8671cd2e5c18765d701016900f6f",
+      "3570ce12f4a71f17d7c1325d17c829ce3dedf636b2c496b1187dd661108ed5d8",
+      "273d770ae938d1afc27fbcf92caf1652b91a31fc36cb39106ed50673c16e4bd1"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable narrow carriageway; greenery and sidewalk excluded. Severe headlight glare samples excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1078-sampled-road-v1",
+    "camera_id": "1078",
+    "camera_view_id": "1078-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "089b3a6a1bfcfc984a2d5ebd54a285ee78253fb5285ef7f5f6103bb6e1603073",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.03
+      },
+      {
+        "x": 0.7,
+        "y": 0.03
+      },
+      {
+        "x": 0.84,
+        "y": 0.93
+      },
+      {
+        "x": 0.14,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "089b3a6a1bfcfc984a2d5ebd54a285ee78253fb5285ef7f5f6103bb6e1603073",
+      "939e9102a9ccb33215fefbc62c15b53b15025c9da1dda5c268957705cf63b284",
+      "bbd4065438eb64959377a558f0de2e56dfe1edb1515d3f84a159203e664e9b4c",
+      "8c3d7ac6fdc08f1ff8b070d7e96cba5abfea13d4a965b6ceca1b5d0195504e56",
+      "797515f711a57e37f04f35e7032622f6020bee3e46c3f6cbfc4ae2b14a82557d",
+      "52fa5559cae5c851016a9350a022d375f67bdfdb0fa0013873f53e9675e9fdde",
+      "10e985ab4445bcef5f5a3103136146f51fe069aae3b53dab075f86e1f55b10cc",
+      "66067fa85ace67cb6497b0e02b4780a566aaad8e5a9e5b6c8bb214aa81b5f9d2",
+      "211514c60f185a008b320f667df882437c012f4412724d22794e82adab6ed5de",
+      "a644e452ba0f24564f813e2c90e3569b0c6a3fea766c5f29f609da76d3f80911",
+      "86a584a56a6501332e7675300f993c12ec881084069dde72039da29c20acb1e7"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable urban street below elevated structure; billboard/sidewalk excluded, final severe glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1103-sampled-road-v1",
+    "camera_id": "1103",
+    "camera_view_id": "1103-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "0e5828c98869537663ecd07e03867c2a5619a33a1636576e0b3307194f86f14c",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.69,
+        "y": 0.1
+      },
+      {
+        "x": 0.76,
+        "y": 0.1
+      },
+      {
+        "x": 0.94,
+        "y": 0.94
+      },
+      {
+        "x": 0.02,
+        "y": 0.94
+      },
+      {
+        "x": 0.36,
+        "y": 0.55
+      },
+      {
+        "x": 0.59,
+        "y": 0.32
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "0e5828c98869537663ecd07e03867c2a5619a33a1636576e0b3307194f86f14c",
+      "ac955fcc3cb1f579f0b4314db3abcac0619ee7a48a4fef022c2450f18f64a3e4",
+      "b193702b50af52a8a82116dc2d52111dfdbf8d4f372c233063b62e8f54893b7f",
+      "b60f8c28e6951cef78b7a18e41f55b0843c56306b4b487dd014ad36207c191bb",
+      "4dc64c45c09c8b97f2a414d5bf399eed5d202cfe4c9d20660de0c981fc78c498",
+      "fd742ac2b81dd1641d94f624ca41b64aedd1e6fb7dc715340206c5b6a48957bf",
+      "6535eff3fe6ddad101eeba4d129fc7e217ba0989c92c561e71a2f3a3e7dd0409",
+      "adebb3de276a9782d3c6261b40a4155d72c36e5e59a09ded2d97ca3fc7c154b6",
+      "e324d04496b292e05abc6d67ecd1896b8a4c72a6143e6f74a36da10ab2ae4bfb",
+      "b9c1b7a71328284aede3045a948ca49c17e50d2e093cbb764d653aa212f4ceb3",
+      "f80700e1c3b4e54f88338d329f1bbad2e357b1e6032b95dae47321d43b5d976c"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near approach; large painted median/turning wedge and sidewalk excluded. Final night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1112-sampled-road-v1",
+    "camera_id": "1112",
+    "camera_view_id": "1112-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "22c338334fc83d5476a6c6257e3beb37ea7c3b49ceb88abb96a3deec884af3ce",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.42,
+        "y": 0.03
+      },
+      {
+        "x": 0.76,
+        "y": 0.03
+      },
+      {
+        "x": 0.98,
+        "y": 0.94
+      },
+      {
+        "x": 0.03,
+        "y": 0.94
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "22c338334fc83d5476a6c6257e3beb37ea7c3b49ceb88abb96a3deec884af3ce",
+      "07376d96005a44f988e8a16d70e98c7acacfff0c556a904cd3f015e69cb073d0",
+      "155de7714b5a284f581909ca0c6fcf4f110c747424057df68097c4ed5ce3a8c2",
+      "8f8f911bc746738790661584f5eae343e5cf1cb68ad71e7c288256508e6ecf4c",
+      "8f8ce8f8cbac90722dc516fd339be4435c1ca18fc28b7785a390e8d68d4d13af",
+      "86f506adb756806be515cd35a02dcaa7ee98c8a6473a59d1061bd7bae492f17a",
+      "c1ba41965b1ec12c7e7aa9b1a049eb412eb7cafc3184efbb28fc6bd2d5a5ccf3",
+      "bc46b3356716fcf1db3474f505dda61c8deb2303e398f444a02cbfb22690a440",
+      "44f3755fc7ee427d20429ca905befce0fdefabefd7aad556aef9aac5d31ae7b8",
+      "d8385c9b9e9a09837a0b6fd75e6e8b79f5a2262566d5a1edef00925e07126e53",
+      "29b61bc27473c99a7d2cbe1660852039dd6ba69c211aaefa3d81693902ce93d1"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable commercial road; road interior excludes right pavement and facade. Severe final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1132-sampled-road-v1",
+    "camera_id": "1132",
+    "camera_view_id": "1132-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "d600c88105a7c878de63f181fa04698eb95a5f9aee91c9ed9010b4d8932ea303",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.49,
+        "y": 0.03
+      },
+      {
+        "x": 0.7,
+        "y": 0.03
+      },
+      {
+        "x": 0.91,
+        "y": 0.92
+      },
+      {
+        "x": 0.07,
+        "y": 0.92
+      },
+      {
+        "x": 0.28,
+        "y": 0.4
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "d600c88105a7c878de63f181fa04698eb95a5f9aee91c9ed9010b4d8932ea303",
+      "e835aa974d8b4c0bf731d66954d7c35ed41aabefd0a8d9b953f7ceb1208be208",
+      "2a9f20114a3bf3b652c40487d1cee8f7d0cc1bbb29df4ff2828bbaeaa08c42bf",
+      "3c34a2d4c6b832103510cb857d3cfcca3ab92088745c2c882db0993d9b3d270e",
+      "64a81689fbf3e82849ef284ec0bb5f713385963f6f7283d4a04900c4a00f12cb",
+      "80241c48bb00699c889976db578b64625dffd24dadc5ea7ad30e4bdf7e0feab8",
+      "4f6dcefc2748f62467d69da523b857a8e5e42a3783fe16bb9214d958b327574a",
+      "823bc3e7bc887f6002341d375e6d25389f57aad535b300d506e159d056c99565",
+      "33bfbe6124e558208f862e53c87e73cf593edf5e2ef77e5bbcddb91b1f9d6d00",
+      "e66c078376f2e5b6e3416686f908664969bd33458d0a1a05a391417c127604b9",
+      "f4100e4092bc273f8df09dd2439d7d6014939907184df797a559c0ec02698494"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near carriageway; planted median and right sidewalk excluded. Final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1188-sampled-road-v1",
+    "camera_id": "1188",
+    "camera_view_id": "1188-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "0fc25caaf52d7b1f7135bf7056ab2b32d6a91a37226ccfef36db971d27aa416b",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.54,
+        "y": 0.35
+      },
+      {
+        "x": 0.65,
+        "y": 0.35
+      },
+      {
+        "x": 0.99,
+        "y": 0.93
+      },
+      {
+        "x": 0.57,
+        "y": 0.93
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "0fc25caaf52d7b1f7135bf7056ab2b32d6a91a37226ccfef36db971d27aa416b",
+      "1a4477ada46a57e9edb777f127751467ff87c366416b7147c4074e82e5d6c019",
+      "70160ab0d57b9da3fa87bdcf83d4778d3cf07ab5164f6ef3bde7c97bb5997c37",
+      "0a1d123198b7ee10f30dc578497c12173d622544aed04cc5d0ee45738a856516",
+      "230df0505ffdea92cf0e9741e0aedaf344ba64fb75c831c24a1fc6afa10d1d52",
+      "71686670be1336f03f4d47447f3349e5c4e9bc69386972f92a7eaf0a3e99832c",
+      "757dc6cce19ece0d382bfdb243e94760ab513e7bf661c0af92377fcefd055e6d",
+      "af4385b36bd42fa9d608df29aab17f674e817921c81cc16b3a89f2b8f93aff61",
+      "ee3b96fba83db182d77c999e1916af604d0a2a595b155020ac5865e0e0014b4b"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable flyover view; right-hand carriageway only, other ramps and center gap excluded. Severe night glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1195-sampled-road-v1",
+    "camera_id": "1195",
+    "camera_view_id": "1195-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "bff1e171ae45099ca30bf11ae37212a81d0e68ab246967a62257157e7a7788b2",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.46,
+        "y": 0.03
+      },
+      {
+        "x": 0.74,
+        "y": 0.03
+      },
+      {
+        "x": 0.99,
+        "y": 0.9
+      },
+      {
+        "x": 0.03,
+        "y": 0.9
+      },
+      {
+        "x": 0.23,
+        "y": 0.42
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "bff1e171ae45099ca30bf11ae37212a81d0e68ab246967a62257157e7a7788b2",
+      "9648f2ee5b6749e0d73fbae7f776d915f846d57d7c4c54e9fe576df2c64cc700",
+      "1df9bfc2482bdeeceff68dc8a4e477af5109efab461320b837b8758fa7d26ccc",
+      "ed283ed04903c670f554e66c0cf4cb03ad109f3ceb0d8b07e751af52b3e38048",
+      "ee8d946bbe047cf4efef26fa9cbcec7b4ac263be10f712eb5ed5fd0fe26bd048",
+      "6a6f78e492f73492062e3e31ee4ae8df2c8d5a88538c174a0188c84c6e5b8510",
+      "48465f295e6f7ea03bf32244593819e3dde07e4993de735590d04ce11670e2fa",
+      "2fdb3a823765c3556d89506ebc0b3dd1914c77f5db4d5f214fa9361f83a53f4d",
+      "e3850bc60629466c7b420cfbb4e6b0048cd01e7ebddb6f462bc8d24addf5fe7e",
+      "b94e86007138b58451f8d1cf2d5cf2671ca2a8a982ec27ec55c1bc8f9eb0dd50",
+      "a5c39c8b49b7662c9bdb88ee98a89170d2e55e55fdb19fe73cdb58a89f8a62ca"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable near approach; central separation/sidewalk and clock strip excluded. Final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1361-sampled-road-v1",
+    "camera_id": "1361",
+    "camera_view_id": "1361-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "2d02436e74da1f1e7d75e80daefe451594a16e56af1d40b50b4250e9a53c1364",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.4,
+        "y": 0.02
+      },
+      {
+        "x": 0.73,
+        "y": 0.02
+      },
+      {
+        "x": 0.97,
+        "y": 0.92
+      },
+      {
+        "x": 0.3,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "2d02436e74da1f1e7d75e80daefe451594a16e56af1d40b50b4250e9a53c1364",
+      "dc45a00cad764f43a316c9c44c5003d474d1899f1626c2c03138cdacb59f4c33",
+      "a1e06af78b4f86664ccaf32da12f9d70d1a87d9ea5589b6ef620632a25e11fb0",
+      "513471bb1a6a3adddbcfb20e5dc15dc64cfa83f90f6ba267346ce7107c767220",
+      "e0673770a0c701793a117f444178b0d20a5c4ae7af62f5364e3e0be76f6e3104",
+      "470102d87d3f7b96feabad659ad474831045b3e32b6bb525d94a52e441c0e517",
+      "83d1ce1df066fff3c9212ac14cd8c963838a7c4e1bf7982d3dc7f4396a75d3d7",
+      "96491b985895e187d9829c45ae8453fb590528be8ccb37e1fc5e9f14b6a58285",
+      "7e5edb8625b3afbee3c71938d61be3b6952d687151d0e3d73d5c7e6aad30ba97",
+      "6b7f571d63843d0f1450ce5639cb29710b02e26c8e43fd3ef13ebf73ead7b4fb",
+      "8bdd05594711993e8b01cd450cb0985e8fb65da1c192e1a286e3aec64d1f1357"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable urban road; left sidewalk and right market edge excluded. Final blur/glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1362-sampled-road-v1",
+    "camera_id": "1362",
+    "camera_view_id": "1362-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "f902d973c299eec4821edfb3a02e1604f9a49380103e5375e886cbfc5a4db83b",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.02,
+        "y": 0.43
+      },
+      {
+        "x": 0.78,
+        "y": 0.43
+      },
+      {
+        "x": 0.76,
+        "y": 0.91
+      },
+      {
+        "x": 0.03,
+        "y": 0.91
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "f902d973c299eec4821edfb3a02e1604f9a49380103e5375e886cbfc5a4db83b",
+      "05ddf1914d3a907f993ae119ae8ef39b733f808a9e25e344ad5e75ef3a5c1a23",
+      "89d90c1a9ed51056f91eaa10c416958e114e7c17b6305c9215b53f78c8ced096",
+      "60e28a2a4c98a08b172c3718d2b46863c9989084404ce09e11994420c7bd0efb",
+      "a931bbb66fd9cc97022be4dbe92797dd640b51bd3fbc22dfded923930be9d452",
+      "87ff79d59362eeca94cb36f5717df29e74f04fbaa76188b3f3c2bdb83743bb47",
+      "b502bc0def2425e82060d7b7fb736d211eedf58639778ca48a0fb94405536036",
+      "d5deb43ea61928e658a2d829760675d4a402a22107ed8401bba32bac0aedfd11",
+      "550d023b5ea717958fb24bd0db6c190bdbbae533a3835412a6c655f1f30237e3",
+      "28a5c08d49dd9af958ea065f5cbf923514544c5e841697a24fd16e41d1d1429a",
+      "ba46c7b7be6bdc8b38201fc5ebcca989b7021dcd5bd5e7f92a87a9fcf819921e",
+      "d31ba6f901bc1bd2ea86aba4447c9524bdba3ca701ecae973853311b7e25a848"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable corner view; foreground roadway band excludes tree-obscured upper scene and sidewalk.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1368-sampled-road-v1",
+    "camera_id": "1368",
+    "camera_view_id": "1368-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "7abdae8f07c0f872f8f379673271ebcd7c5379139a5525ff53f693b24caae163",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.38,
+        "y": 0.32
+      },
+      {
+        "x": 0.96,
+        "y": 0.32
+      },
+      {
+        "x": 1,
+        "y": 0.93
+      },
+      {
+        "x": 0.5,
+        "y": 0.93
+      },
+      {
+        "x": 0.36,
+        "y": 0.6
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "7abdae8f07c0f872f8f379673271ebcd7c5379139a5525ff53f693b24caae163",
+      "be306805382d9d9f5759271f08e7c1f4649c2132a5479705ebd21510dca9efbe",
+      "0352d56f29d373adaf00acaa55b03134cc7a2c100a69e7e51095c5866043d08f",
+      "6db54baa63cd84de11d7911d2423fbd7524f0f7453bbabf41ed440521da81eb3",
+      "629cb7de98a538696e50e57b0e255acb0dcb4cec6c13cbf43638a78279c4f902",
+      "60cf2834481e5f3c2c7d5f2f8b2dbe1406b446fd4f61d89ac4514a50d718cef1",
+      "d12f67ca02989015206401b6fb5cbad298b8108c2f50cd049c5450dbcf5cc24d",
+      "2be490f39546bea9cc26912f7ba19a0b62dca38076df5464b942caa54fd46ce7",
+      "e7e00e8ddeb3332492b5a1b6cce64c01561541535675ef515aee3d2401a8deca",
+      "0068ebe7ca07ef00889b1f0ee60462a3c9eb484d84f021061fdb6aad7d5349d6",
+      "6bffbc793c61d836124830ce9a62271c8cb43c90f09ae95a7a9a1e1ca832ccc9",
+      "ab8b30e026123f2e59213259acd17e8bc49f1904f222d18173352441b338a0ce"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable wide-angle junction; right roadway only, foreground pole/left pedestrian island excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1408-sampled-road-v1",
+    "camera_id": "1408",
+    "camera_view_id": "1408-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "bafa898c6f8bd78b034730fc610bd8da6abc50c802123c24997d365f07eaafc4",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.32,
+        "y": 0.24
+      },
+      {
+        "x": 0.65,
+        "y": 0.24
+      },
+      {
+        "x": 0.97,
+        "y": 0.92
+      },
+      {
+        "x": 0.04,
+        "y": 0.92
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "bafa898c6f8bd78b034730fc610bd8da6abc50c802123c24997d365f07eaafc4",
+      "fbe42ad7ed69138cc8198e23a7037f400dcf0c5382b050a198cddadde7999464",
+      "67a83ddf934f5c7013994ef295c847ef75fca19c3d7ae6f7d33d4f8dde0ba6c9",
+      "994c56e50c5ffb0c12612ca107ae75a24a5fb5a151030f84c539d6b4bce28d1f",
+      "51a9bb738558ac6f91317c8cf108377e5b74502602288a2e67cd3fbe4adec534",
+      "08b313eee301691d43113f01a7ad298320229aec0b8f8224dd43e2ff68300809",
+      "dcc17f8f1e3142bab53de4ae166ffd3045a66937161e000dbc7552eb6dd24906",
+      "2008aa48e14fce79856fd60eac0298e010fb7ea6d9dace19a2cfa6a22186d38c",
+      "16cfc1dcb41142df544d525e076c425102110123a65b163f77dad3f745d14492",
+      "aea61aa232907c12a738d9b58bd8ee4e64835ef3469cf753c3f83a639569316e",
+      "e44835c76a8913c4ba9122cd0f5b39f5a1c0e216794f05ff81fc2647df65ca17",
+      "bf48782092d67250bed28c6ec6896f8764e744b895771b85227c9722dad056aa"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable road below footbridge, moderate haze/compression. Bridge and footpaths excluded; predictions remain provisional.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  },
+  {
+    "region_version_id": "1589-sampled-road-v1",
+    "camera_id": "1589",
+    "camera_view_id": "1589-sampled-view1",
+    "roi_id": "road_total",
+    "reference_image_id": "f134ef4d73b04492fa4663e94a7156b2f5dfe9d804a8a5bf73354f94515e38b4",
+    "reference_width_px": 352,
+    "reference_height_px": 288,
+    "polygon_normalized": [
+      {
+        "x": 0.1,
+        "y": 0.3
+      },
+      {
+        "x": 0.94,
+        "y": 0.3
+      },
+      {
+        "x": 0.99,
+        "y": 0.9
+      },
+      {
+        "x": 0.03,
+        "y": 0.9
+      }
+    ],
+    "overlay_masks_normalized": [],
+    "valid_from_utc": null,
+    "valid_to_utc": null,
+    "member_image_ids": [
+      "f134ef4d73b04492fa4663e94a7156b2f5dfe9d804a8a5bf73354f94515e38b4",
+      "e1c3ce6a874b0b1af815032f62ac3405e98762cfbc2dd9ee8bbb246700e1b5b1",
+      "61c2434be7a61f88bd0297895cacaac94aca98f85946b4f89dcf0354e84c46ae",
+      "373ddc5a0c3a676da06e2ed2967602ff83dfab65d0466be160853cf805fc1c37",
+      "467f88afc76f363fab485b9cb2ddd37868e4df63d857ff65a796af0286605a87",
+      "d4557f04970a2c324a588acd922a4bb2d445a865ecb463924304e33ceff24c7a",
+      "c3b51da881c92809a3ccbd8ca1966ed97b4c2fd0476cfd3f04e726b81a07f51f",
+      "7fc5b0b4b8285625a9a3b83daccb53ecd2a9ce48a933e6ff99e1f07858b9bc49",
+      "539068aeeff3d157617a44f217b2873f353812fbe2ef71c7d4f26d4adb959f7a",
+      "c71cba0fb4dde0951550847e04e62378e1afb5d9bbcc452231d161230d1edd87",
+      "89d8f4814f94a91c52ebd0ff6527bc27c9f121640de694f7315d7ab0f0c912b6"
+    ],
+    "review_status": "approved",
+    "region_group": "road_total",
+    "direction_label": null,
+    "reviewer": "Codex AI visual review",
+    "human_verified": false,
+    "review_scope": "Only explicitly listed, visually reviewed sample images; no automatic full-week pose extrapolation.",
+    "review_notes": "Stable junction. Supplied English camera name is blank; geolocation/name needs review. Severe final glare excluded.",
+    "evidence_manifest_sha256": "8f0b34340b35a87aceaeac97a7a1c8ad37a10f61ff0786e4a27c79b98e4bf0d5"
+  }
+]
