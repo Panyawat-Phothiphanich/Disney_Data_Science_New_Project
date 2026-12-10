@@ -1,0 +1,80 @@
+{
+  "run_id": "2026-11-08T091119.7638-2a2e9d",
+  "created_at": "2026-11-08T09:19:51.226329+00:00",
+  "validation_status": "provisional",
+  "environment": {
+    "torch": "2.15.0",
+    "ultralytics": "8.4.207",
+    "duckdb": "2.0.0",
+    "pyarrow": "23.0.1",
+    "pandas": "2.3.3",
+    "Pillow": "12.3.0"
+  },
+  "environment_lock_sha256": "2d48ece6ab6665dea23afbae7c26ad9a94923f3dcafd73ee7da1e18117ecd6a8",
+  "source_code_hashes": {
+    "detector.py": "8456b6f6aef051a68523e15f49ace4c1249229c7f5b175c35151fa1da0b89dd7",
+    "preview.py": "177fa1fabd11f8db02ddb0d03c1d93fe179f981fcaaaa35b9590862a369ab209",
+    "config.py": "74f55cf8fc71130e9dafde0180a28847c1a8186eb276b0620dc6c27489b11224",
+    "query.py": "1cf8ea2eb35cb2ad957934ccd09b28295a416fc54d9cb22292733505d4cfdcd9",
+    "timestamps.py": "31cb57e618c1048a6d1b33e16ef8679235cbf42809b7e9f53679ebe93cf38437",
+    "observations.py": "51d489a7293294bab329b05c42944db07374df22a184a2eb8d590aa940016c65",
+    "regions.py": "fd67b585ec218341fb5d05a707cd84cdb5364587b477461f8ba40bd5e792e3cf",
+    "evaluation.py": "392a5ea7d7eab64554fef351b069c38e2b406829ec2c054a879d235f40727e7b",
+    "__init__.py": "8f494576879d03046904bdd4a0edc2e03da37eb0c82807732ac47dc84beba600",
+    "features.py": "be3a2d206301ca8c3eade1f6c1b024761d2f2727966dea79f8300fe561d95e6d",
+    "review.py": "b3e44409e61b731c737a6b493553bcbb50d35ad9481cae676318a58a9bfbc841",
+    "review_template.html": "db179ae0bf1c61013fb45286e431ef5a52851bcd3fc261b36c645ceba3e8b826",
+    "cli.py": "f393b2c8c9b70f05582b81d0f24528a120b28adf5d32f0f50e9200a98d64fe06",
+    "pipeline.py": "b96eab7f1905df6674508f841c48677a83f45da7398bd9ceb9a34011f6f4535f",
+    "sampling.py": "8e6f48f8cc46d90518809f02592a97ddd37b6ee2d321abec05e41a8b9c10da1b",
+    "storage.py": "a6e0ed03ceb64fbd09f8224106728ec862547950e80939ca16dfd257e405f3ba",
+    "quality.py": "9b8c9b181c4e3d365c66d96d197960e4cad60651e5ed6ee8be5ab8bfe515ad40",
+    "imaging.py": "9363a459afe8b1f74688bbac04906048a6b838b7538cf25c6d52992169b09f5d",
+    "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "validation.py": "a80f73124eaab5b7e2679bb425427379c9c5672ea7ef73a1f2aca262d69b2c76",
+    "inventory.py": "f2a22845dc9f9d069218418bb6a5ddcb87b6b73845d35ac470fb378ec9071295"
+  },
+  "dataset_id": "2a088ff18129120d2b2b81b270b3cb879328ba9ad9ccb69c8fb2b1febf88ce87",
+  "tables": {
+    "cameras": {
+      "path": "tables/cameras.parquet",
+      "sha256": "87eaed193f5c2b669ae2455c2554c26819e8a0822dfd89d2bb2d0ab5f6aa5abb",
+      "rows": 100
+    },
+    "images": {
+      "path": "tables/images.parquet",
+      "sha256": "2f05212e4602414e572b64025e4e2b608edec8542f95aed722ad3d5f2ea0d8af",
+      "rows": 61319
+    },
+    "observations": {
+      "path": "tables/observations.parquet",
+      "sha256": "b66e1d9178782924864a996e5efa771c1c61ec6e444fef59bdf60bd87513c858",
+      "rows": 61319
+    },
+    "camera_regions": {
+      "path": "tables/camera_regions.parquet",
+      "sha256": "3ba164ea32eb3ed745ecc1debc83b882bb95d12cf59158b701a756207be21179",
+      "rows": 95
+    },
+    "quality_results": {
+      "path": "tables/quality_results.parquet",
+      "sha256": "160dd1b0819ae01ee1df90f1c5e3cfafc6c45d55427d2f15890f980cef8d8d1f",
+      "rows": 61319
+    },
+    "inference_results": {
+      "path": "tables/inference_results.parquet",
+      "sha256": "634e3d3ac030143762cddfde981220de5e76982297c0592f0fd84fc3d10cc836",
+      "rows": 61319
+    },
+    "detections": {
+      "path": "tables/detections.parquet",
+      "sha256": "ec9dbbafe4c540afc3b506b41e35845d1a458f96f4e9132dedc68df7c89e1b6a",
+      "rows": 95982
+    },
+    "traffic_features": {
+      "path": "tables/traffic_features.parquet",
+      "sha256": "7fe14c2767ac580fca9f344b1c1a90a9ab233d3504a711e54e3d2266ecc021e0",
+      "rows": 61319
+    }
+  }
+}
